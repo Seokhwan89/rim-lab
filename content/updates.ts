@@ -14,6 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
+  { date: '2026.11.29', kind: 'News', title: 'Archive: 18 past conference, exhibition and seminar posts with photos added (2022 to 2026)', href: '/news' },
   { date: '2026.11.29', kind: 'News', title: 'Archive: invited seminar at Handong Global University (Oct 2023)', href: '/news#2023-10-invited-seminar-at-handong-global-university' },
   { date: '2026.11.29', kind: 'News', title: 'Archive: invited seminar at UNIST (Dec 2022)', href: '/news#2022-12-invited-seminar-at-unist' },
   { date: '2026.11.26', kind: 'News', title: 'Prof. Jeong gave an invited lecture at LG Electronics PRI', href: '/news#2026-11-invited-lecture-at-lg-electronics-production-engineering-research-instit' },
