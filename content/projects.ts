@@ -171,7 +171,6 @@ export const projects: Project[] = [
     ],
     videos: [
       { id: 'RRY6Vp9R0aA', title: 'COAST: Coaxially Aligned Steerable Guidewire Robot', note: 'Work performed at Georgia Tech (Desai Lab) · © 2020 IEEE' },
-      { id: '_-UkOdVfq1o', title: '2-DoF Meso-scale Continuum Robotic Tool for Pediatric Neurosurgery', note: 'Work performed at Georgia Tech (Desai Lab) · © 2021 IEEE' },
     ],
     pubs: [
       'Design, Modeling, and Control of a Coaxially Aligned Steerable (COAST) Guidewire Robot — IEEE RA-L, 2020',
@@ -209,7 +208,6 @@ export const projects: Project[] = [
     ],
     videos: [
       { id: 'OM03dU-8-aQ', title: 'FLEXotendon Glove-III', note: 'Work performed at Georgia Tech (Desai Lab) · © 2022 IEEE' },
-      { id: 'V69GfhLeuBU', title: 'Voice-Controlled FLEXotendon Glove-II for Spinal Cord Injury', note: 'Work performed at Georgia Tech (Desai Lab) · © 2020 IEEE' },
       { id: 'HTXwTqTGt8E', title: 'FLEXotendon Glove-II with Self-Sealing Suction Cups', note: 'Work performed at Georgia Tech (Desai Lab) · © 2020 IEEE' },
       { id: 'wjMNIGHWg5g', title: 'Hand Exoskeleton with Suction Cup', note: 'Work performed at Georgia Tech (Desai Lab)' },
     ],

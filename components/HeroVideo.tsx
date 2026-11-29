@@ -169,8 +169,10 @@ export default function HeroVideo({ fallbackIds, reelIds }: { fallbackIds: strin
               if (cancelled || slot !== 1 || st.playlistMerged) return;
               if (e.data === window.YT?.PlayerState?.CUED) {
                 st.playlistMerged = true;
-                const list = st.players[1].getPlaylist?.();
-                if (Array.isArray(list) && list.length > 0) st.ids = shuffled(list);
+                // the browser-side playlist also lists UNLISTED videos — keep only ids the server
+                // already approved (public ones) so they never play in the reel
+                const list = (st.players[1].getPlaylist?.() ?? []).filter((id: string) => pool.includes(id));
+                if (list.length > 0) st.ids = shuffled(list);
               }
             },
             onError: () => { if (!cancelled) preload(slot); }, // broken/unembeddable video → next

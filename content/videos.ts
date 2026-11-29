@@ -16,6 +16,9 @@ export const featuredVideos: Video[] = [
 /** IDs cycled in the hero backdrop reel (fallback when the playlist can't be fetched) */
 export const heroReel: string[] = ['0o204ERceus', 'pyLLG74D9jI', 'lJGHvHAex6g', '4oIh14FL_44', 'Qudi73Vm4_c'];
 
+/** RIM Lab YouTube channel (@rimlab.9158) — its public uploads list is 'UU' + this id without the 'UC' prefix */
+export const labChannelId = 'UCwJ4HAFBz6BgOH5ZRa2DtLg';
+
 /** YouTube "Research" playlist that feeds the hero backdrop — new uploads appear automatically */
 export const heroPlaylistId = 'PLAUadnYJsReuafzkvid6k_3qI1vjicdvk';
 

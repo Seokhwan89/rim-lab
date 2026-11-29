@@ -24,6 +24,11 @@
   (긴 변 1200px, q76)로 변환해 넣고 content에서 .webp 경로로 참조한다.
   동영상 파일은 절대 리포에 넣지 않는다(유튜브 임베드만). next/image는
   갤러리에 쓰지 않는다(이미지 최적화 변환 월 5,000회 한도).
+- **유튜브 '일부 공개'(unlisted) 영상은 사이트에 올리지 않는다**(2026-11-29 교수 지시 — 일부러
+  그렇게 둔 영상). 영상을 넣기 전에 `python3 scripts/check-video-visibility.py <id>`로 공개 상태를
+  확인하고, 일부 공개면 projects/publications/videos 어디에도 넣지 않는다. 메인 Research 재생목록
+  그리드·히어로 릴은 `lib/playlist.ts`가 채널 공개 업로드 목록과 대조해 자동으로 걸러낸다.
+  **일부 공개 영상의 ID·링크는 리포(공개)에 적지 않는다** — 링크가 곧 접근 권한이다.
 - 디자인 테마는 다크 네이비 배경에 일렉트릭 시안 포인트(`app/globals.css`의 CSS 변수). 이 테마를 임의로 바꾸지 않는다.
 - 언어는 영어 기본, 불가피한 경우만 한글 병기.
 - 메뉴 순서 유지: Opening, Team, Advisor, Research Projects, News, Publications, Lectures
