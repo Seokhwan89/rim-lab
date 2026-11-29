@@ -29,6 +29,8 @@
   확인하고, 일부 공개면 projects/publications/videos 어디에도 넣지 않는다. 메인 Research 재생목록
   그리드·히어로 릴은 `lib/playlist.ts`가 채널 공개 업로드 목록과 대조해 자동으로 걸러낸다.
   **일부 공개 영상의 ID·링크는 리포(공개)에 적지 않는다** — 링크가 곧 접근 권한이다.
+  예외: 교수가 허락한 영상만 `content/videos.ts`의 `unlistedAllowedIds`에 둔다(2026-11-29 — 이미 게재된
+  조지아텍 논문 영상 2편). 교수 지시 없이 이 목록에 추가하지 않는다.
 - 디자인 테마는 다크 네이비 배경에 일렉트릭 시안 포인트(`app/globals.css`의 CSS 변수). 이 테마를 임의로 바꾸지 않는다.
 - 언어는 영어 기본, 불가피한 경우만 한글 병기.
 - 메뉴 순서 유지: Opening, Team, Advisor, Research Projects, News, Publications, Lectures

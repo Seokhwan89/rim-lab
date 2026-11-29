@@ -77,6 +77,9 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   이 공개 리포에 적지 않는다**(링크=접근 권한). 판별법: 시청 페이지의 `isUnlisted`(클라우드 IP는 봇 차단으로 자주 실패) 또는 채널
   /videos 페이지를 Playwright로 끝까지 스크롤해 얻은 공개 목록(현재 31편)과 대조. 다른 채널 영상(교수 개인 채널 12편 공개 확인,
   MSC KAIST·MERRIC·KROS 연구회)은 그대로 둠.
+  **예외(교수 11/29 "조지아텍 논문 영상 2편은 괜찮음 — 이미 publish된 논문이고 유튜브용으로 올린 것")**: 두 편을
+  projects.ts·publications.ts에 원래대로 복원하고 `content/videos.ts`의 `unlistedAllowedIds`로 메인 그리드·히어로에도 통과시킴.
+  나머지 일부 공개 2편(새 데모 영상)은 계속 제외 — 아래 후속의 ①은 이걸로 처리 완료.
   **후속(교수 지시 11/29 "나중에 전체 공개로 전환되면 그때 올리자")**: 메인 그리드·히어로는 공개 전환 후 10분 내 자동 반영.
   수동으로 되돌릴 것 — ①조지아텍 논문 2건(T-RO 2-DoF meso-scale continuum tool, FLEXotendon Glove-II voice-controlled)의
   publications.ts `video`·projects.ts videos 항목(GT/IEEE note 포함, git 이력 a0168b6 직전 참고) ②새 데모 2편은 공개되면 채널 공개 목록에

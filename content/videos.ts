@@ -19,6 +19,16 @@ export const heroReel: string[] = ['0o204ERceus', 'pyLLG74D9jI', 'lJGHvHAex6g', 
 /** RIM Lab YouTube channel (@rimlab.9158) — its public uploads list is 'UU' + this id without the 'UC' prefix */
 export const labChannelId = 'UCwJ4HAFBz6BgOH5ZRa2DtLg';
 
+/**
+ * Unlisted on YouTube but cleared for the site by the professor (2026-11-29): published
+ * Georgia Tech papers whose videos were uploaded for this purpose. Every OTHER unlisted video
+ * stays off the site until it is made public — do not add ids here without his instruction.
+ */
+export const unlistedAllowedIds: string[] = [
+  '_-UkOdVfq1o', // T-RO 2021 — 2-DoF meso-scale continuum robotic tool (Georgia Tech)
+  'V69GfhLeuBU', // RA-L 2020 — voice-controlled FLEXotendon Glove-II (Georgia Tech)
+];
+
 /** YouTube "Research" playlist that feeds the hero backdrop — new uploads appear automatically */
 export const heroPlaylistId = 'PLAUadnYJsReuafzkvid6k_3qI1vjicdvk';
 

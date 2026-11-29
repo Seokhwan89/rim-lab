@@ -1,4 +1,4 @@
-import { heroPlaylistId, labChannelId, playlistSnapshot, type Video } from '@/content/videos';
+import { heroPlaylistId, labChannelId, playlistSnapshot, unlistedAllowedIds, type Video } from '@/content/videos';
 
 const AGE_UNITS: Record<string, number> = {
   second: 1, minute: 60, hour: 3600, day: 86400, week: 604800, month: 2629800, year: 31557600,
@@ -71,10 +71,11 @@ async function browsePlaylist(listId: string): Promise<Item[]> {
  *
  * UNLISTED videos never reach the site (professor's instruction 2026-11-29 — they are kept
  * unlisted on purpose, and the playlist does contain some): every lab-channel item must also
- * be in the channel's PUBLIC uploads list. Fail-closed: if either list cannot be read, the
+ * be in the channel's PUBLIC uploads list (or in `unlistedAllowedIds`, the professor's
+ * explicit exceptions). Fail-closed: if either list cannot be read, the
  * static snapshot in content/videos.ts (public videos only) is returned instead, so a blocked
  * fetch can neither break the build nor leak an unlisted video.
- * Unlisted video ids are deliberately NOT written anywhere in this (public) repository.
+ * Other unlisted video ids are deliberately NOT written anywhere in this (public) repository.
  */
 export async function getResearchPlaylist(): Promise<Video[]> {
   try {
@@ -87,7 +88,7 @@ export async function getResearchPlaylist(): Promise<Video[]> {
       // newest first; items with unknown age keep their playlist position at the end
       return items
         .map((v, i) => ({ ...v, i }))
-        .filter((v) => !v.own || publicOwn.has(v.id))
+        .filter((v) => !v.own || publicOwn.has(v.id) || unlistedAllowedIds.includes(v.id))
         .sort((a, b) => (a.age - b.age) || (a.i - b.i))
         .map(({ id, title }) => ({ id, title }));
     }

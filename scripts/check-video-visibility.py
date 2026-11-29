@@ -4,6 +4,7 @@
 The lab keeps some videos UNLISTED on purpose; those must not appear on the homepage
 (professor's instruction 2026-11-29). Unlisted videos must not go on the site at all,
 and their ids must not be written into this public repository.
+Only videos the professor explicitly cleared go in `unlistedAllowedIds` (content/videos.ts).
 
 Usage:
     python3 scripts/check-video-visibility.py <videoId> [<videoId> ...]
