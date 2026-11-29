@@ -1,6 +1,6 @@
 // Site-wide update log shown as "Latest Updates" on the home hero (top 5).
 // Add one line here whenever any content goes up — a news item, paper, patent,
-// YouTube video, lecture, team change, etc. Newest first; date = day it went live.
+// YouTube video, lecture, team change, etc. Newest first by when it happened: date = the event/announcement date (for archive posts of past events, the event date, not the posting date).
 
 // Lecture slides are NOT logged here (professor's decision 2026-10-13) — they live only on /lectures.
 export type UpdateKind = 'News' | 'Publication' | 'Patent' | 'Video' | 'Team' | 'Award' | 'Service';
@@ -14,9 +14,6 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
-  { date: '2026.11.29', kind: 'News', title: 'Archive: 18 past conference, exhibition and seminar posts with photos added (2022 to 2026)', href: '/news' },
-  { date: '2026.11.29', kind: 'News', title: 'Archive: invited seminar at Handong Global University (Oct 2023)', href: '/news#2023-10-invited-seminar-at-handong-global-university' },
-  { date: '2026.11.29', kind: 'News', title: 'Archive: invited seminar at UNIST (Dec 2022)', href: '/news#2022-12-invited-seminar-at-unist' },
   { date: '2026.11.26', kind: 'News', title: 'Prof. Jeong gave an invited lecture at LG Electronics PRI', href: '/news#2026-11-invited-lecture-at-lg-electronics-production-engineering-research-instit' },
   { date: '2026.11.23', kind: 'News', title: 'Prof. Jeong gave an invited talk at Smart&Soft 2026, Jeju', href: '/news#2026-11-invited-talk-at-smart-soft-2026-jeju' },
   { date: '2026.11.20', kind: 'News', title: 'Photos from the KSME Annual Meeting 2026 in Jeju — eight talks from the lab', href: '/news#2026-11-ksme-annual-meeting-2026-jeju' },
@@ -43,6 +40,26 @@ export const updates: UpdateItem[] = [
   { date: '2026.09.18', kind: 'Patent', title: 'US continuation filed for the COAST guidewire patent family', href: '/publications' },
   { date: '2026.09.13', kind: 'Patent', title: 'COAST steerable guidewire patent granted in Australia', href: '/publications' },
   { date: '2026.09.09', kind: 'Team', title: 'Gyungseo Choi joins as an undergraduate fellow', href: '/team' },
+  { date: '2026.03.09', kind: 'News', title: 'IEEE AMC 2026, Daegu', href: '/news#2026-03-ieee-amc-2026-daegu' },
+  { date: '2026.02.11', kind: 'News', title: 'Prof. Jeong gave an invited seminar at Yonsei University', href: '/news#2026-02-invited-seminar-at-yonsei-university' },
+  { date: '2025.11.04', kind: 'News', title: 'ICCAS 2025', href: '/news#2025-11-iccas-2025' },
+  { date: '2025.10.19', kind: 'News', title: 'IROS 2025, Hangzhou, China', href: '/news#2025-10-iros-2025-hangzhou-china' },
+  { date: '2025.10.01', kind: 'News', title: 'Humanoids 2025, Seoul', href: '/news#2025-10-humanoids-2025-seoul' },
+  { date: '2025.03.12', kind: 'News', title: 'Automation World 2025', href: '/news#2025-03-automation-world-2025' },
+  { date: '2024.11.13', kind: 'News', title: 'Korea Defense Robotics conference 2024', href: '/news#2024-11-korea-defense-robotics-conference-2024' },
+  { date: '2024.11.06', kind: 'News', title: 'KSME Annual Meeting 2024, Jeju', href: '/news#2024-11-ksme-annual-meeting-2024-jeju' },
+  { date: '2024.10.23', kind: 'News', title: 'RoboWorld 2024', href: '/news#2024-10-roboworld-2024' },
+  { date: '2024.04.24', kind: 'News', title: 'KSME Dynamics and Control Division Spring Conference 2024', href: '/news#2024-04-ksme-dynamics-and-control-division-spring-conference-2024' },
+  { date: '2024.01.09', kind: 'News', title: 'CES 2024, Las Vegas, USA', href: '/news#2024-01-ces-2024-las-vegas-usa' },
+  { date: '2023.10.24', kind: 'News', title: 'Prof. Jeong gave an invited seminar at Handong Global University', href: '/news#2023-10-invited-seminar-at-handong-global-university' },
+  { date: '2023.10.17', kind: 'News', title: 'ICCAS 2023', href: '/news#2023-10-iccas-2023' },
+  { date: '2023.05.29', kind: 'News', title: 'ICRA 2023, London, UK', href: '/news#2023-05-icra-2023-london-uk' },
+  { date: '2022.12.08', kind: 'News', title: 'Prof. Jeong gave an invited seminar at UNIST', href: '/news#2022-12-invited-seminar-at-unist' },
+  { date: '2022.12.01', kind: 'News', title: 'Prof. Jeong gave an invited seminar at Kyung Hee University', href: '/news#2022-12-invited-seminar-at-kyung-hee-university' },
+  { date: '2022.11.27', kind: 'News', title: 'ICCAS 2022', href: '/news#2022-11-iccas-2022' },
+  { date: '2022.08.21', kind: 'News', title: 'BioRob 2022, Seoul', href: '/news#2022-08-biorob-2022-seoul' },
+  { date: '2022.06.22', kind: 'News', title: 'ICROS 2022', href: '/news#2022-06-icros-2022' },
+  { date: '2022.05.11', kind: 'News', title: 'KROC 2022', href: '/news#2022-05-kroc-2022' },
 ];
 
 export const updateColors: Record<UpdateKind, string> = {
