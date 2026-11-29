@@ -68,6 +68,8 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   유튜브 "RIM Hand Test 1"(10/8)·"RIM Hand Test 2"(10/15)는 10/16 교수 지시("왜 반영이 안 되어 있지?")로 게시:
   Robotic Hands 페이지 Demonstrations 3·4번째(DDD·te3rbLkJntU 다음), Latest Updates 1줄. 둘 다 Research 재생목록에
   있어 메인 영상 그리드는 재배포 시 자동 반영(빌드 때 재생목록을 받아오므로 새 업로드는 배포가 있어야 보임).
+- MEE4033 Lecture 15(Motor Control 4: Simulation with MATLAB Simulink, 16p, 2.1 MB)·16(Motor Control 5: Motor Driver and
+  Position Control Experiment, 15p, 2.0 MB) 게시 (2026-11-29, 교수 "이거 올리자"). Latest Updates에는 넣지 않음(강의 규칙).
 - **과거 행사 사진 발굴 — Drive 경유 (2026-11-29, 교수 재지시 "구글 포토 들어가서 다시 봐봐, 행사·사진 둘 다 적절하면 올리게 추려봐")**:
   구글 포토는 여전히 클라우드 접근 불가(Chrome·PC 폴더 연결 없음, PC 브릿지 task-013 무응답) → **Google Drive에 올라간 행사 사진**을
   캘린더와 대조. 유용한 Drive 폴더: 'Seminar'(1hivgyNGdy3bcy4O0DkFD_Jzb-NUAaj5k, 초청강연별 하위 폴더), '랩행사'

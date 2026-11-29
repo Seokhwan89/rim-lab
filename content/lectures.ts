@@ -39,6 +39,22 @@ export const courses: Course[] = [
     active: true,
     lectures: [
       {
+        no: 16,
+        title: 'Motor Control 5: Motor Driver and Position Control Experiment',
+        date: '2026-11-29',
+        file: '/lectures/mee4033-fall-2026/lecture-16-motor-control-5-motor-driver-and-position-control-experiment.pdf',
+        pages: 15,
+        size: '2.0 MB',
+      },
+      {
+        no: 15,
+        title: 'Motor Control 4: Simulation with MATLAB Simulink',
+        date: '2026-11-29',
+        file: '/lectures/mee4033-fall-2026/lecture-15-motor-control-4-simulation-with-matlab-simulink.pdf',
+        pages: 16,
+        size: '2.1 MB',
+      },
+      {
         no: 14,
         title: 'Motor Control 3: Time Constants and Model Identification',
         date: '2026-11-17',
