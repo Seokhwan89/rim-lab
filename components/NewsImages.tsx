@@ -12,6 +12,7 @@ const CLS = {
   singleP: 'h-[360px] w-auto max-w-full rounded-lg border border-rim-line',
   multiPhoto: 'h-44 w-auto max-w-full rounded-lg border border-rim-line sm:h-52',
   multiDoc: 'h-72 w-auto max-w-full rounded-lg border border-rim-line sm:h-80',
+  multiLarge: 'h-72 w-auto max-w-full rounded-lg border border-rim-line sm:h-96',
 };
 
 function isDocument(im: HTMLImageElement): boolean {
@@ -41,14 +42,14 @@ function isDocument(im: HTMLImageElement): boolean {
   }
 }
 
-export default function NewsImages({ images, alt }: { images: string[]; alt: string }) {
+export default function NewsImages({ images, alt, large = false }: { images: string[]; alt: string; large?: boolean }) {
   const single = images.length === 1;
   const apply = (im: HTMLImageElement) => {
     if (!im.naturalWidth) return;
     const portrait = im.naturalHeight > im.naturalWidth * 1.05;
     im.className = single
       ? portrait ? CLS.singleP : CLS.singleL
-      : isDocument(im) ? CLS.multiDoc : CLS.multiPhoto;
+      : isDocument(im) ? CLS.multiDoc : large ? CLS.multiLarge : CLS.multiPhoto;
   };
   return (
     <div className={single ? 'mt-4' : 'mt-4 flex max-w-4xl flex-wrap items-center gap-3'}>
@@ -61,7 +62,7 @@ export default function NewsImages({ images, alt }: { images: string[]; alt: str
           loading="lazy"
           ref={(im) => { if (im && im.complete) apply(im); }}
           onLoad={(e) => apply(e.currentTarget)}
-          className={single ? CLS.singleL : CLS.multiPhoto}
+          className={single ? CLS.singleL : large ? CLS.multiLarge : CLS.multiPhoto}
         />
       ))}
     </div>

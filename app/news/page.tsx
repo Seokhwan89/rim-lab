@@ -43,7 +43,18 @@ export default function NewsPage() {
                   </div>
                   <h2 className="mt-2.5 font-display text-[17.5px] font-semibold leading-snug">{n.title}</h2>
                   {n.body && <p className="mt-2 text-[13.5px] leading-relaxed text-rim-muted">{n.body}</p>}
-                  {n.image && <NewsImages images={[n.image, ...(n.images ?? [])]} alt={n.title} />}
+                  {n.beforeAfter ? (
+                    <div className="mt-1">
+                      {(['before', 'after'] as const).map((k) => (
+                        <div key={k} className="mt-3">
+                          <span className="font-mono text-[12px] uppercase tracking-[0.16em] text-rim-cyan">{k === 'before' ? 'Before' : 'After'}</span>
+                          <NewsImages images={n.beforeAfter![k]} alt={`${n.title} (${k})`} large={k === 'before'} />
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    n.image && <NewsImages images={[n.image, ...(n.images ?? [])]} alt={n.title} large={n.largeImages} />
+                  )}
                   {(n.link || n.links) && (
                     <div className="mt-3 flex flex-wrap gap-4">
                       {n.link && <a href={n.link} target="_blank" rel="noreferrer" className="font-mono text-[12px] uppercase tracking-[0.14em] text-rim-cyan hover:text-rim-cyanLight">Related link ↗</a>}
