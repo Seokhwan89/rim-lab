@@ -3,6 +3,7 @@ export type Video = { id: string; title: string; tag?: string };
 /** Featured on the landing page — representative works, newest first */
 export const featuredVideos: Video[] = [
   { id: '0o204ERceus', title: 'DDD Gripper — Direct-Drive Differential Multi-DOF Robotic Gripper', tag: 'Gripper' },
+  { id: 'DH5Q59xpyS4', title: 'DD-NETS: Direct-Drive Actuation with Nonlinear Elastic Tension Sensing for Robotic Hands', tag: 'Robot Hand' },
   { id: 'lJGHvHAex6g', title: 'Vision-Free Multifingered Blind Grasping Using Uniaxial Fingertip Force Sensing', tag: 'Physical AI' },
   { id: 'pyLLG74D9jI', title: 'Ultra-Low-Impedance Robotic Gripper for High-Bandwidth, Transparent Physical Interaction', tag: 'Gripper' },
   { id: '3eF24n0M4sI', title: 'Automated Terminal-to-Housing Assembly System for Flat Ribbon Cable Harness', tag: 'Automation' },

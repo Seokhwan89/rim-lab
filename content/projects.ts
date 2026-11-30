@@ -61,6 +61,7 @@ export const projects: Project[] = [
       'Recent work includes the RIM Hand — a robotic hand with an accurate carpometacarpal joint and nitinol-reinforced skeletal structure — and earlier prosthetic hands such as the MSC Hand, driven by twisted string actuation.',
     ],
     videos: [
+      { id: 'DH5Q59xpyS4', title: 'DD-NETS: Direct-Drive Actuation with Nonlinear Elastic Tension Sensing for Robotic Hands' },
       { id: '0o204ERceus', title: 'DDD Gripper — Direct-Drive Differential Multi-DOF Robotic Gripper' },
       { id: 'te3rbLkJntU', title: 'Simple Torque-Observation Alignment for Zero-Shot Sim-to-Real Grasping with a Direct-Drive Gripper' },
       { id: 'hoO7AxQQLcg', title: 'Blind Bolt Screwing using the DDD Gripper' },
