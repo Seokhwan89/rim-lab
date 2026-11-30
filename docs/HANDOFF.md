@@ -68,6 +68,8 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   유튜브 "RIM Hand Test 1"(10/8)·"RIM Hand Test 2"(10/15)는 10/16 교수 지시("왜 반영이 안 되어 있지?")로 게시:
   Robotic Hands 페이지 Demonstrations 3·4번째(DDD·te3rbLkJntU 다음), Latest Updates 1줄. 둘 다 Research 재생목록에
   있어 메인 영상 그리드는 재배포 시 자동 반영(빌드 때 재생목록을 받아오므로 새 업로드는 배포가 있어야 보임).
+- 영상 카드 제목 → 유튜브 링크 (2026-12-01, 교수 제안 "제목을 누르면 유튜브로 연결"): `components/VideoTitle.tsx` 추가 — 메인 대표 영상·Research
+  재생목록 그리드·연구 페이지 Demonstrations의 제목이 새 탭으로 유튜브 시청 페이지를 연다(↗ 아이콘, hover 시 시안). 썸네일 클릭은 기존대로 제자리 재생.
 - DD-NETS 영상(DH5Q59xpyS4, 2026-11-30 전체 공개 확인 — 채널 공개 목록·Research 재생목록 둘 다 포함) 게시: 교수 지시로 메인 대표영상 2개 중
   오른쪽(featuredVideos[1], 왼쪽은 DDD Gripper 유지 — Blind Grasping은 3번째로 밀려 메인 그리드로 이동), Robotic Hands 페이지 Demonstrations
   맨 위, Latest Updates 1줄. 관련 특허는 '준직구동 기반 로봇 핸드 구동장치'(KR 10-2025-0097452 외) — 유튜브 설명란 Patent 문구 제안함.

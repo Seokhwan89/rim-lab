@@ -3,6 +3,7 @@ import Reveal from '@/components/Reveal';
 import HeroCanvas from '@/components/HeroCanvas';
 import HeroVideo from '@/components/HeroVideo';
 import LiteYouTube from '@/components/LiteYouTube';
+import VideoTitle from '@/components/VideoTitle';
 import ProjectIcon from '@/components/ProjectIcon';
 import ApplyCard from '@/components/ApplyCard';
 import { researchAreas, projects } from '@/content/projects';
@@ -158,7 +159,7 @@ export default async function Home() {
                 <div className="card card-hover group overflow-hidden p-0">
                   <LiteYouTube id={v.id} title={v.title} className="rounded-b-none" quality="max" />
                   <div className="flex items-start justify-between gap-3 p-4">
-                    <p className="line-clamp-2 text-[13.5px] font-medium leading-snug text-rim-text">{v.title}</p>
+                    <VideoTitle id={v.id} title={v.title} className="line-clamp-2 text-[13.5px]" />
                     {v.tag && <span className="chip shrink-0 border-rim-cyan/40 bg-rim-cyan/10 text-rim-cyan">{v.tag}</span>}
                   </div>
                 </div>
@@ -172,7 +173,7 @@ export default async function Home() {
               <Reveal key={v.id} delay={(i % 4) * 60}>
                 <div className="card card-hover group overflow-hidden p-0">
                   <LiteYouTube id={v.id} title={v.title} className="rounded-b-none" quality="sd" />
-                  <p className="line-clamp-2 p-3 text-[12.5px] font-medium leading-snug text-rim-text">{v.title}</p>
+                  <div className="p-3"><VideoTitle id={v.id} title={v.title} className="line-clamp-2 text-[12.5px]" /></div>
                 </div>
               </Reveal>
             ))}

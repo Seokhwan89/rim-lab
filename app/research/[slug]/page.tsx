@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import PageHero from '@/components/PageHero';
 import Reveal from '@/components/Reveal';
 import LiteYouTube from '@/components/LiteYouTube';
+import VideoTitle from '@/components/VideoTitle';
 import ProjectIcon from '@/components/ProjectIcon';
 import { projects } from '@/content/projects';
 import { publications, type Pub } from '@/content/publications';
@@ -132,7 +133,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                     <div className="card card-hover group overflow-hidden p-0">
                       <LiteYouTube id={v.id} title={v.title} className="rounded-b-none" quality="max" />
                       <div className="p-4">
-                        <p className="text-[13.5px] font-medium leading-snug">{v.title}</p>
+                        <VideoTitle id={v.id} title={v.title} className="block text-[13.5px]" />
                         {v.note && <p className="mt-1 font-mono text-[11px] text-rim-faint">{v.note}</p>}
                       </div>
                     </div>
