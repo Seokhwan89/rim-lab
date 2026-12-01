@@ -14,6 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
+  { date: '2026.12.01', kind: 'Team', title: "Edgar Lee defended his Ph.D. dissertation — RIM Lab's first Ph.D.", href: '/news#2026-12-edgar-lee-defends-his-ph-d-dissertation-rim-lab-s-first-ph-d' },
   { date: '2026.11.30', kind: 'Video', title: 'New video: DD-NETS — direct-drive actuation with nonlinear elastic tension sensing for robotic hands', href: '/research/robotic-hands' },
   { date: '2026.11.26', kind: 'News', title: 'Prof. Jeong gave an invited lecture at LG Electronics PRI', href: '/news#2026-11-invited-lecture-at-lg-electronics-production-engineering-research-instit' },
   { date: '2026.11.23', kind: 'News', title: 'Prof. Jeong gave an invited talk at Smart&Soft 2026, Jeju', href: '/news#2026-11-invited-talk-at-smart-soft-2026-jeju' },
