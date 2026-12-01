@@ -9,7 +9,7 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 - 이에드가 박사학위 디펜스 뉴스 (2026-12-01, 교수 지시): 연구실 1호 박사. news.ts 최상단
   'Edgar Lee defends his Ph.D. dissertation — RIM Lab's first Ph.D.'(Members, 사진
-  `2026-12-edgar-lee-phd-defense.webp` — 교수가 보낸 발표 사진 전체), Latest Updates에 Team 행.
+  `2026-12-edgar-lee-defense.webp` — 교수가 두 번째로 보낸 사진으로 교체. /images는 30일 캐시라 사진 교체 시 파일명을 바꿔야 함), Latest Updates에 Team 행.
   본문은 "defended"까지만 적음(학위 수여는 졸업 때 별도 소식). team.ts는 그대로 —
   졸업 후 Alumni 이동·진로는 교수 지시 때 반영.
 
