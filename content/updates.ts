@@ -14,7 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
-  { date: '2026.12.08', kind: 'Team', title: 'Joonho Seo and Eunkyu Choi defended their M.S. theses', href: '/news#2026-12-joonho-seo-and-eunkyu-choi-defend-their-m-s-theses' },
+  { date: '2026.12.08', kind: 'Team', title: 'Joonho Seo and Eunkyu Choi successfully defended their M.S. theses', href: '/news#2026-12-joonho-seo-and-eunkyu-choi-successfully-defend-their-m-s-theses' },
   { date: '2026.12.08', kind: 'News', title: 'Prof. Jeong interviewed by Edaily on the hardware limits of humanoid robots', href: '/news#2026-12-prof-jeong-interviewed-by-edaily-on-the-hardware-limits-of-humanoid-robo' },
   { date: '2026.12.01', kind: 'Team', title: "Dr. Edgar Lee passed his Ph.D. defense — RIM Lab's first Ph.D.", href: '/news#2026-12-dr-edgar-lee-passes-his-ph-d-defense-rim-lab-s-first-ph-d' },
   { date: '2026.11.30', kind: 'Video', title: 'New video: DD-NETS — direct-drive actuation with nonlinear elastic tension sensing for robotic hands', href: '/research/robotic-hands' },

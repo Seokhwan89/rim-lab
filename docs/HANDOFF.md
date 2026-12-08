@@ -8,9 +8,9 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 ## 완료된 것
 
 - 서준호·최은규 석사 최종 디펜스 뉴스 (2026-12-08, 교수가 사진 6장 전달): news.ts 최상단 'Joonho Seo and Eunkyu Choi
-  defend their M.S. theses'(Members; 사진 2장 `2026-12-ms-defense-seo/choi.webp` — 각자 웃는 근접 사진 1장씩, 나머지 4장은
+  successfully defend their M.S. theses'(Members; 사진 2장 `2026-12-ms-defense-seo/choi.webp` — 각자 웃는 근접 사진 1장씩, 나머지 4장은
   미사용) + Latest Updates Team 행. 논문 제목은 표지 슬라이드 그대로(하네스 과제 — 제목 외 기술 내용은 적지 않음).
-  통과 여부는 교수가 말하지 않아 "defended"로만 적음. 졸업(2027.02) 때 Alumni 이동·진로는 교수 지시로.
+  교수 확인: 둘 다 통과 — "successfully defended"로 표기. 졸업(2027.02) 때 Alumni 이동·진로는 교수 지시로.
 
 - 이데일리 인터뷰 기사 뉴스 (2026-12-08, 교수가 링크 전달 "기사 인터뷰함"): 「춤추고 권투하는 휴머노이드…정작 일할 곳이
   없다」(신영빈 기자, 12/8) — 오링 교체·조립 사례, AI 대비 하드웨어 발전 속도, 충돌 충격은 기계 특성이 좌우한다는 교수 발언.
