@@ -320,3 +320,25 @@ COAST 가이드와이어 유럽출원 EP 21793176.5 등록예정 통지. 등록�
    촬영일] 또는 "없음"·"애매함(이유)". 길면 그룹별로 나눠 보낸다. 사진 속 인물 이름을 모르면 추측하지 말 것.
 4. 홈페이지 게시는 클라우드가 교수 확인을 받은 뒤 한다 — PC에서는 리포를 수정하지 않는다.
 5. .bridge-done 에 task-013 기록.
+
+## task-014 (2026-12-12) — CV 일괄 갱신: 특허 2줄 + 학회 활동 1줄 + 머리글 날짜 + PDF 재출력 (task-011·012 포함, 이것 하나만 수행하면 됨)
+(교수 지시 2026-12-12 "오랜만에 연구실 홈페이지 및 CV 업데이트하자". Drive의 CV PDF가 아직 2026-10-26본이라
+task-011·012가 미수행 상태 — 이 task가 둘을 대체한다. task-013(구글 포토)은 이 task와 무관하니 건너뛰어도 된다.)
+
+대상 파일: task-004~009와 같은 CV Word 파일과 같은 폴더의 같은 이름 PDF.
+
+할 일 (서식 그대로, 텍스트만 교체/추가 — 문자열이 이미 바뀌어 있으면 건너뛰고 보고):
+"International Patent" 절
+1. "US Patent, US19/265,263, patent pending (2025.7.10)"  →  "US Patent, US19/265,263 (approved 2026.11)"
+2. COAST 가이드와이어 "European Patent" 줄: "EP21793176.5, patent pending (2021.4.21)"  →  "EP21793176.5 (approved 2026.11)"
+   (주의: 다른 패밀리의 "EP20766820.3, patent pending"·"EP20766664.5, patent pending" 줄은 그대로 둔다)
+"Academic Activity" > "Domestic Conference Activity" 절
+3. "Organizing Committee, Institute of Control, Robotics and Systems Annual Conference (ICROS) 2025" 줄 **바로 위**에
+   같은 서식(글머리표·영문/국문 2단)으로 한 줄 추가:
+   영문 "Elected Council Member, Institute of Control, Robotics and Systems (ICROS), 2027 – 2028"
+   국문 "제어로봇시스템학회 선출평의원 (2027–2028)"
+공통
+4. 페이지 머리글 날짜 "October 26, 2026" → "December 12, 2026"
+5. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
+6. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 1~3번 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수(7쪽 유지 여부), 저장 시각.
+7. .bridge-done 에 task-011, task-012, task-014 기록.
