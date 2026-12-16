@@ -22,6 +22,9 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   toward a Ph.D.)'와 'AI Graduate School: 3 positions…' 두 줄을 'M.S. admission: only through the AX Graduate School (AI dept.
   affiliation, same lab) — 3 openings · 석사 입학: AX대학원 입학 조건으로만 가능 — TO 3명' 한 줄로 합침(주황 강조). AX대학원 =
   기존 'AI Graduate School / AI Convergence Program' 줄과 같은 과정이라고 보고 합친 것 — 교수에게 알림.
+  **AX대학원 링크(교수 지시)**: 그 줄의 'AX Graduate School'·'AX대학원'을 https://ax.sogang.ac.kr 로 연결(`AX_URL`, 새 탭).
+  주소 출처는 AX대학원 2027 전기 신입생 모집 공고(김박사넷 게시, 문의처가 AX사업단 메일과 일치) — 교수 메일에는 9월 입학설명회
+  신청 폼 링크뿐이었음. 이 환경에서는 해당 사이트가 열리지 않아(HTTPS 인증서 검증 실패, HTTP는 오류 페이지) 실제 접속은 교수 확인 필요.
 
 - 홈페이지·CV 정기 점검 (2026-12-12, 교수 "오랜만에 연구실 홈페이지 및 CV 업데이트하자", 11/12 이후 메일 확인):
   ①ICROS 2027–2028 선출평의원(Elected Council Member) → advisor.ts editorial + Latest Updates(Service, 12/10).

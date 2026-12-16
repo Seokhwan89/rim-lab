@@ -63,6 +63,22 @@ const tracks = [
 /** Track items starting with one of these prefixes are emphasised in orange (current-TO notices). */
 const HIGHLIGHT = ['Fall 2027 admission', 'M.S. admission'];
 
+/** Sogang AX Graduate School (Dept. of Artificial Intelligence) — official site, linked from the M.S. notice. */
+const AX_URL = 'https://ax.sogang.ac.kr';
+
+/** Turn the AX Graduate School name (English or Korean) inside a notice into a link to its site. */
+function withAxLink(text: string) {
+  return text.split(/(AX Graduate School|AX대학원)/).map((seg, i) =>
+    seg === 'AX Graduate School' || seg === 'AX대학원' ? (
+      <a key={i} href={AX_URL} target="_blank" rel="noreferrer" className="underline decoration-orange-400/70 underline-offset-[3px] hover:text-orange-300">
+        {seg} ↗
+      </a>
+    ) : (
+      seg
+    ),
+  );
+}
+
 const funding: { name: string; desc: string; href?: string }[] = [
   { name: 'Full Funding Track', desc: 'Complete tuition coverage plus living expenses through government / industry research projects.' },
   { name: 'Albatross Fellowship', desc: '100% tuition for top 10% GPA.', href: 'https://gradsch.sogang.ac.kr/gradsch/gradsch04_3_2.html' },
@@ -101,7 +117,7 @@ export default function OpeningPage() {
                         <li key={x} className={`flex gap-3 text-[14px] leading-relaxed ${hot ? 'font-semibold text-orange-400' : 'text-rim-muted'}`}>
                           <span className={`mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full ${hot ? 'bg-orange-400' : 'bg-rim-cyan'}`} />
                           {/* highlighted notices put the Korean half (after ' · ') on its own line */}
-                          {hot ? <span>{x.split(' · ').map((part) => <span key={part} className="block">{part}</span>)}</span> : x}
+                          {hot ? <span>{x.split(' · ').map((part) => <span key={part} className="block">{withAxLink(part)}</span>)}</span> : x}
                         </li>
                       );
                     })}
