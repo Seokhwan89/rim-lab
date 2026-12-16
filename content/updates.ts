@@ -20,6 +20,7 @@ export const updates: UpdateItem[] = [
   { date: '2026.12.10', kind: 'Service', title: 'Prof. Jeong elected to the ICROS Council for 2027–2028', href: '/advisor' },
   { date: '2026.12.08', kind: 'Team', title: 'Joonho Seo and Eunkyu Choi successfully defended their M.S. theses', href: '/news#2026-12-joonho-seo-and-eunkyu-choi-successfully-defend-their-m-s-theses' },
   { date: '2026.12.08', kind: 'News', title: 'Prof. Jeong interviewed by Edaily on the hardware limits of humanoid robots', href: '/news#2026-12-prof-jeong-interviewed-by-edaily-on-the-hardware-limits-of-humanoid-robo' },
+  { date: '2026.12.04', kind: 'News', title: 'Kickoff of the POSCO DX industry–academia project on humanoid VLA (Sogang AX Graduate School)', href: '/news#2026-12-kickoff-of-the-posco-dx-industry-academia-project-on-humanoid-vla' },
   { date: '2026.12.01', kind: 'Team', title: "Dr. Edgar Lee passed his Ph.D. defense — RIM Lab's first Ph.D.", href: '/news#2026-12-dr-edgar-lee-passes-his-ph-d-defense-rim-lab-s-first-ph-d' },
   { date: '2026.11.30', kind: 'Video', title: 'New video: DD-NETS — direct-drive actuation with nonlinear elastic tension sensing for robotic hands', href: '/research/robotic-hands' },
   { date: '2026.11.26', kind: 'News', title: 'Prof. Jeong gave an invited lecture at LG Electronics PRI', href: '/news#2026-11-invited-lecture-at-lg-electronics-production-engineering-research-instit' },

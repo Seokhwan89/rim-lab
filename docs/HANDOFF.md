@@ -7,6 +7,13 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- 포스코DX 산학프로젝트 킥오프 뉴스 (2026-12-16, 교수 지시 — AX대학원 홈페이지 12/4 공지 링크 전달, "사진 그대로 가져와도 됨"):
+  뉴스 'Kickoff of the POSCO DX industry–academia project on humanoid VLA'(Grant, 사진 3장 `2026-12-poscodx-kickoff(-2,-3).webp`,
+  출처 링크·사진 출처 표기) + Latest Updates(12/04). **이로써 '포스코DX VLA 과제 게시 안 함' 규칙은 이 공개 공지 범위
+  (과제명·참여 교수·킥오프 사실)까지는 풀림** — 그 밖의 과제 세부(예산·내부 일정·회의록·셋업 상세)는 여전히 게시하지 않는다.
+  ax.sogang.ac.kr는 서버가 중간 인증서를 안 보내 curl이 실패함 — leaf의 AIA(crt.sectigo.com)에서 중간 인증서를 받아
+  `--cacert`에 합쳐 검증 후 접속(검증 끄지 않음). 게시글 본문은 `/bbs/ax/918/<글번호>/artclView.do`.
+
 - IEEE TBME 논문 게재 승인 반영 (2026-12-16, 교수 지시 — Yash Chitalia 12/15 메일): "Some Robots Downstairs: Do robots have a place in
   Sterile Processing?"(루이빌대 주도 narrative review, 교수는 공저자·교신은 Y. Chitalia, TBME-02292-2026.R1). publications.ts 최상단
   (note 'Accepted Dec 2026', 링크 없음), 뉴스(Publication, 사진 없음), Latest Updates 1줄. CV는 브릿지 **task-015**.
