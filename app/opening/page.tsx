@@ -11,7 +11,8 @@ const tracks = [
     title: 'Graduate Program',
     chip: 'Priority',
     items: [
-      'Fall 2027 admission (2027-2): 2 openings for the Ph.D. and integrated M.S./Ph.D. programs · 2027년 2학기 입학: 박사 및 석박통합과정 TO 2명',
+      // shown in orange so it stands out (professor's instruction 2026-12-16) — see HIGHLIGHT below
+      'Fall 2027 admission (2027-2): 2 openings for the Ph.D. and integrated M.S./Ph.D. programs · 2027년 2학기 입학: 박사·석박통합과정 TO\u00a02명',
       'Integrated M.S./Ph.D. and Ph.D. programs (priority)',
       'M.S. program (considered when continuing toward a Ph.D.)',
       'AI Graduate School: 3 positions for 2027-1,2 (AI Convergence Program — same lab, AI dept. affiliation)',
@@ -60,6 +61,9 @@ const tracks = [
   },
 ];
 
+/** Track items starting with this prefix are emphasised in orange (current-TO notices). */
+const HIGHLIGHT = 'Fall 2027 admission';
+
 const funding: { name: string; desc: string; href?: string }[] = [
   { name: 'Full Funding Track', desc: 'Complete tuition coverage plus living expenses through government / industry research projects.' },
   { name: 'Albatross Fellowship', desc: '100% tuition for top 10% GPA.', href: 'https://gradsch.sogang.ac.kr/gradsch/gradsch04_3_2.html' },
@@ -92,11 +96,16 @@ export default function OpeningPage() {
                   <span className="chip mb-3 inline-block border-rim-cyan/40 bg-rim-cyan/10 text-rim-cyan">{t.chip}</span>
                   <h2 className="h-sub">{t.title}</h2>
                   <ul className="mt-5 space-y-3">
-                    {t.items.map((x) => (
-                      <li key={x} className="flex gap-3 text-[14px] leading-relaxed text-rim-muted">
-                        <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-rim-cyan" /> {x}
-                      </li>
-                    ))}
+                    {t.items.map((x) => {
+                      const hot = x.startsWith(HIGHLIGHT);
+                      return (
+                        <li key={x} className={`flex gap-3 text-[14px] leading-relaxed ${hot ? 'font-semibold text-orange-400' : 'text-rim-muted'}`}>
+                          <span className={`mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full ${hot ? 'bg-orange-400' : 'bg-rim-cyan'}`} />
+                          {/* highlighted notices put the Korean half (after ' · ') on its own line */}
+                          {hot ? <span>{x.split(' · ').map((part) => <span key={part} className="block">{part}</span>)}</span> : x}
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
               </Reveal>

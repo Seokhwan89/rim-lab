@@ -11,6 +11,8 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   'New dual-arm robot platform set up in the lab'(Lab Life, `2026-12-dual-arm-platform.webp`)로 게시 — 장비 소개로만 쓰고
   과제·기업명은 적지 않음, 3D 렌더 6장은 미사용. ②Opening의 Graduate Program 첫 줄에 'Fall 2027 admission (2027-2): 2 openings
   for the Ph.D. and integrated M.S./Ph.D. programs · 2027년 2학기 입학: 박사 및 석박통합과정 TO 2명'. Latest Updates 2줄.
+  이 줄은 교수 지시로 **주황색(orange-400) 굵게** 표시(app/opening/page.tsx `HIGHLIGHT` 접두어로 판별, 국문은 다음 줄) —
+  테마 예외는 이 TO 공지 한 줄뿐. TO가 바뀌면 문구와 `HIGHLIGHT`를 함께 고칠 것.
 
 - 홈페이지·CV 정기 점검 (2026-12-12, 교수 "오랜만에 연구실 홈페이지 및 CV 업데이트하자", 11/12 이후 메일 확인):
   ①ICROS 2027–2028 선출평의원(Elected Council Member) → advisor.ts editorial + Latest Updates(Service, 12/10).
