@@ -11,6 +11,7 @@ const tracks = [
     title: 'Graduate Program',
     chip: 'Priority',
     items: [
+      'Fall 2027 admission (2027-2): 2 openings for the Ph.D. and integrated M.S./Ph.D. programs · 2027년 2학기 입학: 박사 및 석박통합과정 TO 2명',
       'Integrated M.S./Ph.D. and Ph.D. programs (priority)',
       'M.S. program (considered when continuing toward a Ph.D.)',
       'AI Graduate School: 3 positions for 2027-1,2 (AI Convergence Program — same lab, AI dept. affiliation)',
