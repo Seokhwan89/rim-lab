@@ -7,12 +7,21 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- IEEE TBME 논문 게재 승인 반영 (2026-12-16, 교수 지시 — Yash Chitalia 12/15 메일): "Some Robots Downstairs: Do robots have a place in
+  Sterile Processing?"(루이빌대 주도 narrative review, 교수는 공저자·교신은 Y. Chitalia, TBME-02292-2026.R1). publications.ts 최상단
+  (note 'Accepted Dec 2026', 링크 없음), 뉴스(Publication, 사진 없음), Latest Updates 1줄. CV는 브릿지 **task-015**.
+  **후속**: arXiv 등록(12/16경 예정)·IEEE Xplore Early Access가 뜨면 publications.ts `link`와 note, 뉴스 `links`를 채울 것.
+
 - 양팔 로봇 사진 뉴스 + 2027-2 TO 표시 (2026-12-16, 교수 지시): ①김도영 12/15 메일 첨부(zip)의 실물 사진 1장을 뉴스
   'New dual-arm robot platform set up in the lab'(Lab Life, `2026-12-dual-arm-platform.webp`)로 게시 — 장비 소개로만 쓰고
   과제·기업명은 적지 않음, 3D 렌더 6장은 미사용. ②Opening의 Graduate Program 첫 줄에 'Fall 2027 admission (2027-2): 2 openings
   for the Ph.D. and integrated M.S./Ph.D. programs · 2027년 2학기 입학: 박사 및 석박통합과정 TO 2명'. Latest Updates 2줄.
   이 줄은 교수 지시로 **주황색(orange-400) 굵게** 표시(app/opening/page.tsx `HIGHLIGHT` 접두어로 판별, 국문은 다음 줄) —
-  테마 예외는 이 TO 공지 한 줄뿐. TO가 바뀌면 문구와 `HIGHLIGHT`를 함께 고칠 것.
+  TO가 바뀌면 문구와 `HIGHLIGHT`를 함께 고칠 것.
+  **추가(같은 날, 교수 지시)**: "석사 입학은 AX대학원 입학 조건만 가능, TO 3명" → 기존 'M.S. program (considered when continuing
+  toward a Ph.D.)'와 'AI Graduate School: 3 positions…' 두 줄을 'M.S. admission: only through the AX Graduate School (AI dept.
+  affiliation, same lab) — 3 openings · 석사 입학: AX대학원 입학 조건으로만 가능 — TO 3명' 한 줄로 합침(주황 강조). AX대학원 =
+  기존 'AI Graduate School / AI Convergence Program' 줄과 같은 과정이라고 보고 합친 것 — 교수에게 알림.
 
 - 홈페이지·CV 정기 점검 (2026-12-12, 교수 "오랜만에 연구실 홈페이지 및 CV 업데이트하자", 11/12 이후 메일 확인):
   ①ICROS 2027–2028 선출평의원(Elected Council Member) → advisor.ts editorial + Latest Updates(Service, 12/10).

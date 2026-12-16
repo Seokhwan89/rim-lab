@@ -15,6 +15,7 @@ export type UpdateItem = {
 
 export const updates: UpdateItem[] = [
   { date: '2026.12.16', kind: 'News', title: 'Fall 2027 openings: 2 positions for the Ph.D. and integrated M.S./Ph.D. programs', href: '/opening#graduate' },
+  { date: '2026.12.15', kind: 'Publication', title: 'Paper accepted to IEEE TBME: a review of robots for hospital sterile processing (with Univ. of Louisville)', href: '/news#2026-12-review-paper-on-robots-for-hospital-sterile-processing-accepted-to-ieee-' },
   { date: '2026.12.15', kind: 'News', title: 'New dual-arm robot platform set up in the lab', href: '/news#2026-12-new-dual-arm-robot-platform-set-up-in-the-lab' },
   { date: '2026.12.10', kind: 'Service', title: 'Prof. Jeong elected to the ICROS Council for 2027–2028', href: '/advisor' },
   { date: '2026.12.08', kind: 'Team', title: 'Joonho Seo and Eunkyu Choi successfully defended their M.S. theses', href: '/news#2026-12-joonho-seo-and-eunkyu-choi-successfully-defend-their-m-s-theses' },

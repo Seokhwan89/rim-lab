@@ -342,3 +342,19 @@ task-011·012가 미수행 상태 — 이 task가 둘을 대체한다. task-013(
 5. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
 6. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 1~3번 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수(7쪽 유지 여부), 저장 시각.
 7. .bridge-done 에 task-011, task-012, task-014 기록.
+
+## task-015 (2026-12-16) — CV 저널 논문 1편 추가 + 머리글 날짜 + PDF 재출력 (PC 로컬 파일)
+(교수 지시 2026-12-16 "yash 메일 보면 논문 accept되었으니 업데이트 하자" — IEEE TBME 12/15 게재 승인, TBME-02292-2026.R1.)
+
+대상 파일: task-014와 같은 CV Word 파일과 같은 폴더의 같은 이름 PDF.
+
+할 일 (서식 그대로 — 문자열이 이미 있으면 건너뛰고 보고):
+"Lists of Scientific Publications" > "Journal Articles" 절
+1. 첫 항목("E. Choi, J. Seo, S. Lee, S. Jeong*, “Automated Terminal-to-Housing Assembly System …”) **바로 위**에 같은 서식으로 한 항목 추가:
+   R. Sankaranarayanan, M. H. Masoudi, J. Fordeck, P. Stuart, N. Ahn, J. Noh, J. Heibeyn, S. Jeong, A. Sungarian, Y. Chitalia*, “Some Robots Downstairs: Do robots have a place in Sterile Processing?” in IEEE Transactions on Biomedical Engineering, 2026 (Accepted)
+   (저자 표기는 논문 원고 순서 그대로, 교신저자는 Y. Chitalia. 기존 항목들처럼 S. Jeong에 굵게/밑줄 등 강조 서식이 있으면 동일하게 적용)
+공통
+2. 페이지 머리글 날짜 "December 12, 2026" → "December 16, 2026"
+3. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
+4. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 추가한 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수, 저장 시각.
+5. .bridge-done 에 task-015 기록.
