@@ -7,6 +7,10 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- MEE4033 Lecture 19~23 슬라이드 추가 (2026-12-17): 19 Active Filter (with Experiment, 24쪽 2.6 MB) · 20 Semiconductors and Diode
+  (29쪽 2.9 MB) · 21 Bipolar Junction Transistor (BJT) (17쪽 1.6 MB) · 22 MOSFET (25쪽 2.7 MB) · 23 MOSFET (with Experiment, 17쪽 1.5 MB).
+  **Lecture 17·18은 받은 적 없어 목록에서 비어 있음** — 교수가 보내면 추가. Latest Updates 미게재 규칙 유지.
+
 - 포스코DX 산학프로젝트 킥오프 뉴스 (2026-12-16, 교수 지시 — AX대학원 홈페이지 12/4 공지 링크 전달, "사진 그대로 가져와도 됨"):
   뉴스 'Kickoff of the POSCO DX industry–academia project on humanoid VLA'(Grant, 사진 3장 `2026-12-poscodx-kickoff(-2,-3).webp`,
   출처 링크·사진 출처 표기) + Latest Updates(12/04). **이로써 '포스코DX VLA 과제 게시 안 함' 규칙은 이 공개 공지 범위
