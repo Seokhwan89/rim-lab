@@ -22,6 +22,9 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   Sterile Processing?"(루이빌대 주도 narrative review, 교수는 공저자·교신은 Y. Chitalia, TBME-02292-2026.R1). publications.ts 최상단
   (note 'Accepted Dec 2026', 링크 없음), 뉴스(Publication, 사진 없음), Latest Updates 1줄. CV는 브릿지 **task-015**.
   arXiv 등록 반영(2026-12-18): arXiv:2612.29047(12/17 게시) → publications.ts `link`·note, 뉴스 `links`.
+  썸네일(같은 날, 교수 지시): 원고 Fig. 2(세척 스테이션 사진 3컷 — 저자 촬영분)를 pubs 이미지로, 뉴스에도 같은 그림. Fig. 1(워크플로
+  다이어그램)은 가로로 너무 길어(약 6.7:1) 3:2 썸네일 칸에서 안 보여 제외, Fig. 6·7·9·10은 타 논문 재사용 그림이라 제외.
+  CV는 task-015 수행 확인(공개 PDF 머리글 December 16, 2026, Journal Articles 첫 줄에 TBME 논문 '2026 (Accepted)', 7쪽).
   **후속**: IEEE Xplore Early Access가 뜨면 링크를 Xplore로 바꾸고 arXiv는 Preprint로 남길 것(T-ASE 논문과 같은 방식).
 
 - 양팔 로봇 사진 뉴스 + 2027-2 TO 표시 (2026-12-16, 교수 지시): ①김도영 12/15 메일 첨부(zip)의 실물 사진 1장을 뉴스
