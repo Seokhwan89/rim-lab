@@ -7,6 +7,11 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- Publications에 **Preprint 구분 신설** (2026-12-19, 교수 지적 — 학회 투고 후 arXiv에 먼저 올린 논문이 JOURNAL로 표기됨):
+  Pub.type에 'preprint' 추가, arXiv만 있는 3편(길항 건구동 로봇 핸드 2609.36241, Torque-Observation Alignment 2609.29031,
+  Ultra-Low-Impedance Gripper 2608.09198)을 journal → preprint로. 페이지에 Preprints 탭·PREPRINT 칩(amber)·히어로 집계 추가
+  (저널 편수는 3 줄어듦). **채택되면 type을 journal/conference로, venue·note를 실제 게재처로 바꿀 것.**
+
 - MEE4033 Lecture 19~23 슬라이드 추가 (2026-12-17): 19 Active Filter (with Experiment, 24쪽 2.6 MB) · 20 Semiconductors and Diode
   (29쪽 2.9 MB) · 21 Bipolar Junction Transistor (BJT) (17쪽 1.6 MB) · 22 MOSFET (25쪽 2.7 MB) · 23 MOSFET (with Experiment, 17쪽 1.5 MB).
   **Lecture 17·18은 받은 적 없어 목록에서 비어 있음** — 교수가 보내면 추가. Latest Updates 미게재 규칙 유지.

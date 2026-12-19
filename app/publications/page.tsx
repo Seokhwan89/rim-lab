@@ -10,6 +10,7 @@ const TYPES = [
   { key: 'all', label: 'All' },
   { key: 'journal', label: 'Journals' },
   { key: 'conference', label: 'Conferences' },
+  { key: 'preprint', label: 'Preprints' },
   { key: 'domestic', label: 'Domestic' },
   { key: 'patents', label: 'Patents' },
 ] as const;
@@ -53,6 +54,7 @@ export default function PublicationsPage() {
     journal: publications.filter((p) => p.type === 'journal').length,
     conference: publications.filter((p) => p.type === 'conference').length,
     domestic: publications.filter((p) => p.type === 'domestic').length,
+    preprint: publications.filter((p) => p.type === 'preprint').length,
     patents: patents.length,
   };
 
@@ -61,7 +63,7 @@ export default function PublicationsPage() {
       <PageHero
         eyebrow="Publications"
         title={<>Peer-reviewed <span className="grad-cyan">output</span></>}
-        desc={`${counts.journal} international journal papers · ${counts.conference} peer-reviewed conference papers · ${counts.domestic} domestic publications · ${counts.patents} patent families (KR, US, EP, JP, CN and more).`}
+        desc={`${counts.journal} international journal papers · ${counts.conference} peer-reviewed conference papers · ${counts.domestic} domestic publications · ${counts.preprint} preprints · ${counts.patents} patent families (KR, US, EP, JP, CN and more).`}
       />
       <section className="bg-rim-bg py-16">
         <div className="container-site">
@@ -100,7 +102,7 @@ export default function PublicationsPage() {
                                   <a href={p.link} target="_blank" rel="noreferrer" className="transition-colors hover:text-rim-cyan">{p.title}</a>
                                 ) : p.title}
                               </h2>
-                              <span className={`chip shrink-0 ${p.type === 'journal' ? 'border-cyan-300/40 bg-cyan-300/10 text-cyan-300' : p.type === 'conference' ? 'border-violet-300/40 bg-violet-300/10 text-violet-300' : p.type === 'patent' ? 'border-emerald-300/40 bg-emerald-300/10 text-emerald-300' : 'border-slate-300/40 bg-slate-300/10 text-slate-300'}`}>
+                              <span className={`chip shrink-0 ${p.type === 'journal' ? 'border-cyan-300/40 bg-cyan-300/10 text-cyan-300' : p.type === 'conference' ? 'border-violet-300/40 bg-violet-300/10 text-violet-300' : p.type === 'patent' ? 'border-emerald-300/40 bg-emerald-300/10 text-emerald-300' : p.type === 'preprint' ? 'border-amber-300/40 bg-amber-300/10 text-amber-300' : 'border-slate-300/40 bg-slate-300/10 text-slate-300'}`}>
                                 {p.type}
                               </span>
                             </div>
