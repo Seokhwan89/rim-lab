@@ -11,6 +11,9 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   Pub.type에 'preprint' 추가, arXiv만 있는 3편(길항 건구동 로봇 핸드 2609.36241, Torque-Observation Alignment 2609.29031,
   Ultra-Low-Impedance Gripper 2608.09198)을 journal → preprint로. 페이지에 Preprints 탭·PREPRINT 칩(amber)·히어로 집계 추가
   (저널 편수는 3 줄어듦). **채택되면 type을 journal/conference로, venue·note를 실제 게재처로 바꿀 것.**
+  **CV에도 반영(2026-12-20, 교수 지시)**: 브릿지 **task-016** — CV에 '▶ Preprints (arXiv)' 소제목을 만들고, Journal Articles에
+  있던 arXiv 항목("Why Look at It at All?…" in Arxiv)을 옮기고 사이트 Preprint 3편을 추가, 머리글 12/20. CV에는 그 3편이 원래
+  없었고 'Under review: Two journal paper' 줄만 있었음 — 그 줄은 건드리지 않음(중복 여부는 교수 판단).
 
 - MEE4033 Lecture 19~23 슬라이드 추가 (2026-12-17): 19 Active Filter (with Experiment, 24쪽 2.6 MB) · 20 Semiconductors and Diode
   (29쪽 2.9 MB) · 21 Bipolar Junction Transistor (BJT) (17쪽 1.6 MB) · 22 MOSFET (25쪽 2.7 MB) · 23 MOSFET (with Experiment, 17쪽 1.5 MB).

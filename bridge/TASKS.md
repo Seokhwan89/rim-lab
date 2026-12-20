@@ -358,3 +358,30 @@ task-011·012가 미수행 상태 — 이 task가 둘을 대체한다. task-013(
 3. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
 4. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 추가한 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수, 저장 시각.
 5. .bridge-done 에 task-015 기록.
+
+## task-016 (2026-12-20) — CV 논문 목록에 Preprint 구분 신설 + 머리글 날짜 + PDF 재출력 (PC 로컬 파일)
+(교수 지시 2026-12-20 "CV에도 preprint 구분 반영해줘" — 홈페이지 Publications에서 arXiv에만 있는 논문을 JOURNAL이 아니라
+PREPRINT로 분리한 것과 맞춤. 학회 투고 후 arXiv에 먼저 올린 논문이 저널 논문으로 보이지 않게 하려는 것.)
+
+대상 파일: task-015와 같은 CV Word 파일과 같은 폴더의 같은 이름 PDF.
+
+할 일 (서식은 기존 소제목·항목과 동일하게 — 이미 되어 있는 항목은 건너뛰고 보고):
+"Lists of Scientific Publications" 절
+1. "▶ Under review" 블록(그 아래 "Two journal paper" 줄 포함)과 "▶ Journal Articles (…)" 소제목 **사이**에 새 소제목 추가:
+   ▶ Preprints (arXiv)
+   (소제목 서식은 "▶ Journal Articles"와 동일)
+2. "▶ Journal Articles" 안에 있는 아래 항목을 **잘라내어** 새 Preprints 소제목 아래 첫 항목으로 옮긴다(문구·Video 링크 그대로):
+   E. Lee, J. Choi, T. Kim, C. Nam*, S. Jeong*, “Why Look at It at All?: Vision-Free Multifingered Blind Grasping Using Uniaxial Fingertip Force Sensing” in Arxiv, 2026 - Video
+3. 그 아래에 다음 3편을 같은 서식으로 추가(홈페이지 Preprint 3편; S. Jeong 강조 서식은 기존 항목과 동일하게, "- Video"는 기존 항목처럼 하이퍼링크):
+   a. C. Lee, H. Kwon, S. Kim, S. Moon, S. Jeong*, “Design and Validation of an Antagonistic Tendon-Driven Dexterous Robotic Hand with Bidirectional Operation” in arXiv:2609.36241, 2026
+   b. D. Kim, E. Lee, H. Park, C. Lee, C. Han, U. Hwang, S. Jeong*, “Simple Torque-Observation Alignment for Zero-Shot Sim-to-Real Grasping with a Direct-Drive Gripper” in arXiv:2609.29031, 2026 - Video
+      (Video 링크: https://www.youtube.com/watch?v=te3rbLkJntU)
+   c. J. Lee, A. Choi, S. Jeong*, “Ultra-Low-Impedance Robotic Gripper for High-Bandwidth and Transparent Physical Interaction” in arXiv:2608.09198, 2026 - Video
+      (Video 링크: https://www.youtube.com/watch?v=pyLLG74D9jI)
+4. 그 밖의 줄("▶ Under review"의 "Two journal paper", 연구 요약의 "(Publications: Arxiv 2026)" 등)은 건드리지 않는다.
+공통
+5. 페이지 머리글 날짜 "December 16, 2026" → "December 20, 2026"
+6. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
+7. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: Preprints 소제목 아래 4개 항목의 최종 텍스트, Journal Articles에서 빠진 항목 확인,
+   머리글 날짜, PDF 쪽수(7쪽에서 늘었는지), 저장 시각.
+8. .bridge-done 에 task-016 기록.
