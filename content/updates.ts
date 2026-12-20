@@ -14,6 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
+  { date: '2026.12.20', kind: 'News', title: 'New workspace R614, and new robot arms on the Team page (AgileX NERO dual-arm platform, FAIRINO FR5)', href: '/news#2026-12-new-workspace-r614' },
   { date: '2026.12.16', kind: 'News', title: 'Fall 2027 openings: 2 positions for the Ph.D. and integrated M.S./Ph.D. programs', href: '/opening#graduate' },
   { date: '2026.12.15', kind: 'Publication', title: 'Paper accepted to IEEE TBME: a review of robots for hospital sterile processing (with Univ. of Louisville)', href: '/news#2026-12-review-paper-on-robots-for-hospital-sterile-processing-accepted-to-ieee-' },
   { date: '2026.12.15', kind: 'News', title: 'New dual-arm robot platform set up in the lab', href: '/news#2026-12-new-dual-arm-robot-platform-set-up-in-the-lab' },

@@ -33,11 +33,16 @@ export const labGallery: { src: string; caption: string }[] = [
   { src: '/images/lab/workspace-cy507.webp', caption: 'Workspace 2 (CY507)' },
   { src: '/images/lab/workspace-te608a.webp', caption: 'Workspace 3 (TE608A) — moved in July 2026' },
   { src: '/images/lab/workspace-te608a-2.webp', caption: 'Workspace 3 (TE608A) — student work area' },
+  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 4 (R614) — newly assigned in December 2026' },
+  { src: '/images/lab/workspace-r614-2.webp', caption: 'Workspace 4 (R614) — electronics workbench and desks' },
+  { src: '/images/lab/workspace-r614-3.webp', caption: 'Workspace 4 (R614) — open floor and kitchenette' },
 ];
 
 
 /** Equipment & facilities (from the lab's own records) */
 export const equipment: { src?: string; caption: string; icon?: 'hand' | 'sensor' }[] = [
+  { src: '/images/lab/equipment-agilex-dual-arm.webp', caption: 'Dual-arm manipulation platform — two AgileX NERO arms with grippers on a mobile stand' },
+  { src: '/images/lab/equipment-fairino-fr5.webp', caption: 'FAIRINO FR5 — collaborative robot arm, 5 kg payload, 922 mm reach (image: FAIRINO)' },
   { src: '/images/lab/equipment-manipulator.webp', caption: 'Robotic manipulator' },
   { src: '/images/lab/equipment-mini-arm.webp', caption: 'Mini robot arm' },
   { src: '/images/lab/equipment-3d-printing.webp', caption: '3D printing lab (SLA, FDM)' },

@@ -7,6 +7,13 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- 새 로봇팔 2종 + R614 새 공간 (2026-12-20, 교수 지시): ①Team > Equipment 맨 앞에 'Dual-arm manipulation platform — two AgileX
+  NERO arms…'(김도영 12/15 메일 실물 사진을 검은 4:3 캔버스에 배치, `equipment-agilex-dual-arm.webp`)와 'FAIRINO FR5 — collaborative
+  robot arm, 5 kg payload, 922 mm reach (image: FAIRINO)'(실물 사진이 없어 제조사 fairino.com 제품 이미지, `equipment-fairino-fr5.webp`
+  — 실물 사진을 받으면 교체). FR5는 11월 1대 입고, 추가 구매는 진행 중이라 대수는 적지 않음. ②R614: Team > Lab 갤러리에
+  'Workspace 4 (R614)' 3장 + 뉴스 'New workspace: R614'(Lab Life, 사진 4장 `workspace-r614(-2,-3,-4).webp`) + Latest Updates 1줄.
+  R614를 '네 번째 공간(추가 배정)'으로 적음 — 기존 공간 대체인지는 교수 확인 필요.
+
 - Publications에 **Preprint 구분 신설** (2026-12-19, 교수 지적 — 학회 투고 후 arXiv에 먼저 올린 논문이 JOURNAL로 표기됨):
   Pub.type에 'preprint' 추가, arXiv만 있는 3편(길항 건구동 로봇 핸드 2609.36241, Torque-Observation Alignment 2609.29031,
   Ultra-Low-Impedance Gripper 2608.09198)을 journal → preprint로. 페이지에 Preprints 탭·PREPRINT 칩(amber)·히어로 집계 추가
