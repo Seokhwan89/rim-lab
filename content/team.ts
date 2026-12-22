@@ -44,7 +44,7 @@ export const labGallery: { src: string; caption: string }[] = [
 /** Equipment & facilities (from the lab's own records) */
 export const equipment: { src?: string; caption: string; icon?: 'hand' | 'sensor' }[] = [
   { src: '/images/lab/equipment-agilex-dual-arm.webp', caption: 'Dual-arm manipulation platform — two AgileX NERO arms with grippers on a mobile stand' },
-  { src: '/images/lab/equipment-fairino-fr5.webp', caption: 'FAIRINO FR5 — collaborative robot arm, 5 kg payload, 922 mm reach (image: FAIRINO)' },
+  { src: '/images/lab/equipment-fairino-fr5-lab.webp', caption: 'FAIRINO FR5 — collaborative robot arm, 5 kg payload, 922 mm reach' },
   { src: '/images/lab/equipment-manipulator.webp', caption: 'Robotic manipulator' },
   { src: '/images/lab/equipment-mini-arm.webp', caption: 'Mini robot arm' },
   { src: '/images/lab/equipment-3d-printing.webp', caption: '3D printing lab (SLA, FDM)' },
