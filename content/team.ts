@@ -25,19 +25,47 @@ export const groupPhoto = {
   caption: 'RIM Lab members in the renovated lab space (RA313), 2025',
 };
 
-/** Lab & facilities gallery */
-export const labGallery: { src: string; caption: string }[] = [
-  { src: '/images/lab/lab-space-1.webp', caption: 'Workspace 1 (RA313) — main research space' },
-  { src: '/images/lab/lab-equipment.webp', caption: 'Workspace 1 (RA313) — robot experiment area' },
-  { src: '/images/lab/lab-space-2.webp', caption: 'Workspace 1 (RA313) — renovated interior' },
-  { src: '/images/lab/workspace-te608a.webp', caption: 'Workspace 2 (TE608A) — moved in July 2026' },
-  { src: '/images/lab/workspace-te608a-2.webp', caption: 'Workspace 2 (TE608A) — student work area' },
-  { src: '/images/lab/r614-sign.webp', caption: 'Workspace 3 (R614) — new lab space opened in December 2026' },
-  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 3 (R614) — office and meeting area' },
-  { src: '/images/lab/r614-workbench.webp', caption: 'Workspace 3 (R614) — electronics workbench and desks' },
-  { src: '/images/lab/r614-mocap.webp', caption: 'Workspace 3 (R614) — motion-capture (OptiTrack) experiment area' },
-  { src: '/images/lab/r614-3dprint.webp', caption: 'Workspace 3 (R614) — 3D printing room' },
-  { src: '/images/lab/r614-floor.webp', caption: 'Workspace 3 (R614) — open experiment floor' },
+/** Lab spaces, shown on the Team page grouped by workspace (one block per room).
+ *  New photo → add it to the `photos` of the room it was taken in; new room → add a block. */
+export const workspaces: { id: string; label: string; room: string; building: string; note: string; photos: { src: string; caption: string }[] }[] = [
+  {
+    id: 'ra313',
+    label: 'Workspace 1',
+    room: 'RA313',
+    building: 'Ricci Hall A',
+    note: 'Main research space',
+    photos: [
+      { src: '/images/lab/lab-space-1.webp', caption: 'Main research space' },
+      { src: '/images/lab/lab-equipment.webp', caption: 'Robot experiment area' },
+      { src: '/images/lab/lab-space-2.webp', caption: 'Renovated interior' },
+    ],
+  },
+  {
+    id: 'te608a',
+    label: 'Workspace 2',
+    room: 'TE608A',
+    building: 'Teilhard Hall',
+    note: 'Moved in July 2026',
+    photos: [
+      { src: '/images/lab/workspace-te608a.webp', caption: 'Lab space' },
+      { src: '/images/lab/workspace-te608a-2.webp', caption: 'Student work area' },
+    ],
+  },
+  {
+    id: 'r614',
+    label: 'Workspace 3',
+    room: 'R614',
+    building: 'Ricci Hall',
+    note: 'Opened in December 2026',
+    photos: [
+      { src: '/images/lab/r614-sign.webp', caption: 'Lab sign at the entrance' },
+      { src: '/images/lab/workspace-r614.webp', caption: 'Office and meeting area' },
+      { src: '/images/lab/r614-workbench.webp', caption: 'Electronics workbench and desks' },
+      { src: '/images/lab/r614-mocap.webp', caption: 'Motion-capture (OptiTrack) experiment area' },
+      { src: '/images/lab/r614-3dprint.webp', caption: '3D printing room' },
+      { src: '/images/lab/r614-floor.webp', caption: 'Open experiment floor' },
+    ],
+  },
 ];
 
 

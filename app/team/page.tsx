@@ -3,7 +3,7 @@ import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import Reveal from '@/components/Reveal';
 import ProjectIcon from '@/components/ProjectIcon';
-import { pi, staff, phd, ms, undergrad, alumni, groupPhoto, labGallery, equipment, type Member } from '@/content/team';
+import { pi, staff, phd, ms, undergrad, alumni, groupPhoto, workspaces, equipment, type Member } from '@/content/team';
 
 export const metadata: Metadata = { title: 'Team' };
 
@@ -155,16 +155,31 @@ export default function TeamPage() {
             </Reveal>
           </Section>
 
-          <Section title="Lab & Facilities" count={labGallery.length}>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {labGallery.map((g, i) => (
-                <Reveal key={g.src} delay={(i % 3) * 70}>
-                  <figure className="card card-hover h-full overflow-hidden p-0">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={g.src} alt={g.caption} loading="lazy" className="aspect-[4/3] w-full object-cover" />
-                    <figcaption className="px-4 py-3 text-[12.5px] leading-snug text-rim-muted">{g.caption}</figcaption>
-                  </figure>
-                </Reveal>
+          <Section title="Lab & Facilities" count={workspaces.length}>
+            {/* one block per workspace so it is clear which photos belong to which room */}
+            <div className="space-y-12">
+              {workspaces.map((w) => (
+                <div key={w.id} id={w.id} className="scroll-mt-28">
+                  <Reveal>
+                    <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-b border-rim-line pb-3">
+                      <span className="font-mono text-[12px] uppercase tracking-[0.16em] text-rim-cyan">{w.label}</span>
+                      <h3 className="font-display text-[21px] font-semibold leading-none text-rim-text">{w.room}</h3>
+                      <span className="text-[13.5px] text-rim-muted">{w.building} · {w.note}</span>
+                      <span className="ml-auto font-mono text-[12px] text-rim-faint">{w.photos.length} photos</span>
+                    </div>
+                  </Reveal>
+                  <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {w.photos.map((g, i) => (
+                      <Reveal key={g.src} delay={(i % 3) * 70}>
+                        <figure className="card card-hover h-full overflow-hidden p-0">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={g.src} alt={`${w.room} — ${g.caption}`} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                          <figcaption className="px-4 py-3 text-[12.5px] leading-snug text-rim-muted">{g.caption}</figcaption>
+                        </figure>
+                      </Reveal>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </Section>

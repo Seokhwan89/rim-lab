@@ -7,6 +7,11 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- Team의 연구 공간 사진을 방별로 묶음 (2026-12-22, 교수 지적 — workspace가 섞여 보임): `labGallery`(한 줄 그리드) →
+  `workspaces`(content/team.ts, 방마다 label·room·building·note·photos). Team 페이지 'Lab & Facilities'가 Workspace 1 RA313 ·
+  2 TE608A · 3 R614 블록으로 나뉘고, 블록마다 머리줄(번호·호실·건물·설명·사진 수)과 사진 그리드. 사진 설명에서 'Workspace N (호실) —'
+  접두어는 뺌. **새 사진은 해당 방의 photos에, 새 방은 블록을 추가.** 1280px·390px 캡처로 확인.
+
 - R614 새 연구실 오픈 반영 (2026-12-22, 교수 지시 "장소 있는 곳 업데이트, 뉴스도, 새 연구실 오픈" + 사진 7장): 뉴스를
   'New lab space opens in R614'로 교체(간판·문패·실험 공간·작업대·모션캡처·3D 프린팅실·사무 공간·탕비 8장, `r614-*.webp`),
   Team 갤러리 R614 6장으로 교체, Team 히어로 'Lab: R614 · RA313', 푸터 주소 'R614 (Ricci Hall) · RA313 (Ricci Hall A), …',
