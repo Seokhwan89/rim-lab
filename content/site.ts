@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Robotic hardware and physical intelligence for dexterous interaction with the real world.',
   email: 'seokhwan@sogang.ac.kr',
   phone: '+82-2-705-7886',
-  address: 'RA313, Ricci Hall A, Sogang University, 35 Baekbeom-ro, Mapo-gu, Seoul, Korea',
+  address: 'R614 (Ricci Hall) · RA313 (Ricci Hall A), Sogang University, 35 Baekbeom-ro, Mapo-gu, Seoul, Korea',
   youtube: 'https://www.youtube.com/@rimlab.9158',
   scholar: 'https://scholar.google.com/citations?user=_e2qTHcAAAAJ',
   applyForm: 'https://forms.gle/iL8kcczz2YYmdbne7',

@@ -33,9 +33,12 @@ export const labGallery: { src: string; caption: string }[] = [
   { src: '/images/lab/workspace-cy507.webp', caption: 'Workspace 2 (CY507)' },
   { src: '/images/lab/workspace-te608a.webp', caption: 'Workspace 3 (TE608A) — moved in July 2026' },
   { src: '/images/lab/workspace-te608a-2.webp', caption: 'Workspace 3 (TE608A) — student work area' },
-  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 4 (R614) — newly assigned in December 2026' },
-  { src: '/images/lab/workspace-r614-2.webp', caption: 'Workspace 4 (R614) — electronics workbench and desks' },
-  { src: '/images/lab/workspace-r614-3.webp', caption: 'Workspace 4 (R614) — open floor and kitchenette' },
+  { src: '/images/lab/r614-sign.webp', caption: 'Workspace 4 (R614) — new lab space opened in December 2026' },
+  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 4 (R614) — office and meeting area' },
+  { src: '/images/lab/r614-workbench.webp', caption: 'Workspace 4 (R614) — electronics workbench and desks' },
+  { src: '/images/lab/r614-mocap.webp', caption: 'Workspace 4 (R614) — motion-capture (OptiTrack) experiment area' },
+  { src: '/images/lab/r614-3dprint.webp', caption: 'Workspace 4 (R614) — 3D printing room' },
+  { src: '/images/lab/r614-floor.webp', caption: 'Workspace 4 (R614) — open experiment floor' },
 ];
 
 

@@ -58,7 +58,7 @@ export default function TeamPage() {
       <PageHero
         eyebrow="Team"
         title={<>The people who <span className="grad-cyan">build it</span></>}
-        desc="Lab: RA313 · Sogang University. We design, machine, solder, and train — every member ships hardware that works in the real world."
+        desc="Lab: R614 · RA313 · Sogang University. We design, machine, solder, and train — every member ships hardware that works in the real world."
       />
       {/* Group photo */}
       <section className="border-b border-rim-line bg-rim-bg">

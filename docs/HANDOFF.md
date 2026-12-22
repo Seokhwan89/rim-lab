@@ -7,6 +7,13 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- R614 새 연구실 오픈 반영 (2026-12-22, 교수 지시 "장소 있는 곳 업데이트, 뉴스도, 새 연구실 오픈" + 사진 7장): 뉴스를
+  'New lab space opens in R614'로 교체(간판·문패·실험 공간·작업대·모션캡처·3D 프린팅실·사무 공간·탕비 8장, `r614-*.webp`),
+  Team 갤러리 R614 6장으로 교체, Team 히어로 'Lab: R614 · RA313', 푸터 주소 'R614 (Ricci Hall) · RA313 (Ricci Hall A), …',
+  Latest Updates는 R614(12/22)와 로봇팔(12/20) 두 줄로 분리. 12/20의 야간 사진 3장(workspace-r614-2~4)은 삭제.
+  문패: 614 = 로봇공학 및 지능형 메커니즘 연구실, 614A = 정석환 교수연구실. **RA313을 계속 쓰는지(주소에서 뺄지)는 교수 확인 필요**
+  — 지금은 두 곳을 함께 표기. Advisor의 교수 연구실(Room 236, Building K)은 그대로.
+
 - 새 로봇팔 2종 + R614 새 공간 (2026-12-20, 교수 지시): ①Team > Equipment 맨 앞에 'Dual-arm manipulation platform — two AgileX
   NERO arms…'(김도영 12/15 메일 실물 사진을 검은 4:3 캔버스에 배치, `equipment-agilex-dual-arm.webp`)와 'FAIRINO FR5 — collaborative
   robot arm, 5 kg payload, 922 mm reach (image: FAIRINO)'(실물 사진이 없어 제조사 fairino.com 제품 이미지, `equipment-fairino-fr5.webp`
