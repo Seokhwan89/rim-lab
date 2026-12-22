@@ -7,6 +7,13 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
 
 ## 완료된 것
 
+- 방문 통계 점검 + 수동 스냅샷 (2026-12-22, 교수 "홈페이지 통계 봐봐"): `scripts/snapshot-analytics.py --days 40`을 이 세션에서 실행해
+  11/21~12/21 31일분을 visitors.json·visitors.md에 보존(누적 일별 방문자 합 1,659). **자동 Routine 'RIM Lab 방문통계 스냅샷'이
+  11/16·12/1·12/16에 실행은 됐지만(상태 SUCCEEDED) main에 커밋이 하나도 안 들어와, 11/5~11/20 16일분은 무료 플랜 31일 한도를 넘어
+  영구 유실.** 원격에 그 세션들의 브랜치도 없음 — 원인(토큰 미설정·push 거부 등)은 해당 세션 보고를 교수가 열어 봐야 확인 가능.
+  다음 자동 실행은 2027-01-01. 그 전에 원인을 못 고치면 12/22 이후 수치는 1/22경부터 사라지니, 대화형 세션에서 위 명령을 수동 실행할 것.
+  참고: 'RIM Lab weekly news update' Routine도 12/21 실행이 9초 만에 끝남 — 정상 수행 여부 의심, 교수에게 알림.
+
 - Team의 연구 공간 사진을 방별로 묶음 (2026-12-22, 교수 지적 — workspace가 섞여 보임): `labGallery`(한 줄 그리드) →
   `workspaces`(content/team.ts, 방마다 label·room·building·note·photos). Team 페이지 'Lab & Facilities'가 Workspace 1 RA313 ·
   2 TE608A · 3 R614 블록으로 나뉘고, 블록마다 머리줄(번호·호실·건물·설명·사진 수)과 사진 그리드. 사진 설명에서 'Workspace N (호실) —'

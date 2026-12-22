@@ -821,8 +821,3522 @@
      1
     ]
    }
+  },
+  "2026-11-21": {
+   "visitors": 35,
+   "pageviews": 109,
+   "pages": {
+    "/": [
+     17,
+     27
+    ],
+    "/opening": [
+     15,
+     20
+    ],
+    "/team": [
+     13,
+     19
+    ],
+    "/advisor": [
+     6,
+     7
+    ],
+    "/lectures": [
+     5,
+     8
+    ],
+    "Others": [
+     5,
+     9
+    ],
+    "/research": [
+     4,
+     5
+    ],
+    "/research/robotic-hands": [
+     4,
+     5
+    ],
+    "/news": [
+     3,
+     3
+    ],
+    "/publications": [
+     3,
+     4
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     33,
+     101
+    ],
+    "google.com": [
+     6,
+     7
+    ],
+    "search.naver.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     29,
+     102
+    ],
+    "PK": [
+     3,
+     4
+    ],
+    "CM": [
+     1,
+     1
+    ],
+    "TR": [
+     1,
+     1
+    ],
+    "US": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-22": {
+   "visitors": 30,
+   "pageviews": 95,
+   "pages": {
+    "/": [
+     21,
+     28
+    ],
+    "/team": [
+     14,
+     18
+    ],
+    "/publications": [
+     7,
+     8
+    ],
+    "/lectures": [
+     5,
+     5
+    ],
+    "/opening": [
+     5,
+     5
+    ],
+    "/advisor": [
+     4,
+     4
+    ],
+    "/news": [
+     4,
+     5
+    ],
+    "/research": [
+     3,
+     4
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     5
+    ],
+    "/research/hand-exoskeletons": [
+     3,
+     3
+    ],
+    "Others": [
+     3,
+     11
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     28,
+     83
+    ],
+    "google.com": [
+     9,
+     11
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "search.naver.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     23,
+     73
+    ],
+    "US": [
+     2,
+     4
+    ],
+    "CM": [
+     1,
+     1
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     4
+    ],
+    "PK": [
+     1,
+     7
+    ],
+    "SN": [
+     1,
+     1
+    ],
+    "TW": [
+     1,
+     5
+    ]
+   }
+  },
+  "2026-11-23": {
+   "visitors": 45,
+   "pageviews": 189,
+   "pages": {
+    "/": [
+     31,
+     50
+    ],
+    "/team": [
+     17,
+     23
+    ],
+    "/news": [
+     13,
+     16
+    ],
+    "/advisor": [
+     10,
+     14
+    ],
+    "/publications": [
+     10,
+     11
+    ],
+    "/research": [
+     9,
+     20
+    ],
+    "/opening": [
+     7,
+     9
+    ],
+    "/research/robotic-hands": [
+     7,
+     11
+    ],
+    "Others": [
+     6,
+     24
+    ],
+    "/lectures": [
+     4,
+     4
+    ],
+    "/research/magnetic-gear": [
+     3,
+     7
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     41,
+     172
+    ],
+    "google.com": [
+     9,
+     12
+    ],
+    "library.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "youtube.com": [
+     2,
+     2
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     38,
+     164
+    ],
+    "US": [
+     3,
+     14
+    ],
+    "CM": [
+     1,
+     1
+    ],
+    "LK": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     8
+    ],
+    "PK": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-24": {
+   "visitors": 58,
+   "pageviews": 189,
+   "pages": {
+    "/": [
+     43,
+     73
+    ],
+    "/team": [
+     17,
+     25
+    ],
+    "/news": [
+     14,
+     25
+    ],
+    "/advisor": [
+     11,
+     12
+    ],
+    "/opening": [
+     8,
+     28
+    ],
+    "/publications": [
+     8,
+     9
+    ],
+    "/research": [
+     5,
+     7
+    ],
+    "/lectures": [
+     4,
+     6
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     4,
+     4
+    ],
+    "/research/robotic-hands": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     53,
+     174
+    ],
+    "youtube.com": [
+     10,
+     11
+    ],
+    "google.com": [
+     5,
+     5
+    ],
+    "bing.com": [
+     1,
+     1
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "t.co": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     27,
+     85
+    ],
+    "Others": [
+     8,
+     41
+    ],
+    "CA": [
+     6,
+     7
+    ],
+    "US": [
+     6,
+     42
+    ],
+    "JP": [
+     5,
+     7
+    ],
+    "NL": [
+     2,
+     2
+    ],
+    "SG": [
+     2,
+     2
+    ],
+    "AU": [
+     1,
+     1
+    ],
+    "CH": [
+     1,
+     1
+    ],
+    "CM": [
+     1,
+     4
+    ],
+    "CN": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-25": {
+   "visitors": 45,
+   "pageviews": 134,
+   "pages": {
+    "/": [
+     40,
+     59
+    ],
+    "/team": [
+     15,
+     22
+    ],
+    "/lectures": [
+     9,
+     14
+    ],
+    "/news": [
+     9,
+     12
+    ],
+    "/advisor": [
+     7,
+     10
+    ],
+    "/opening": [
+     7,
+     9
+    ],
+    "/publications": [
+     7,
+     11
+    ],
+    "/research": [
+     6,
+     9
+    ],
+    "/research/robotic-hands": [
+     4,
+     4
+    ],
+    "/research/magnetic-gear": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     3
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     41,
+     139
+    ],
+    "google.com": [
+     5,
+     5
+    ],
+    "youtube.com": [
+     4,
+     4
+    ],
+    "bing.com": [
+     1,
+     1
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     2
+    ],
+    "instagram.com": [
+     1,
+     1
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "m.youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     37,
+     137
+    ],
+    "JP": [
+     3,
+     4
+    ],
+    "BR": [
+     1,
+     2
+    ],
+    "CH": [
+     1,
+     3
+    ],
+    "CM": [
+     1,
+     3
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "DE": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "Others": [
+     1,
+     1
+    ],
+    "PS": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-26": {
+   "visitors": 47,
+   "pageviews": 189,
+   "pages": {
+    "/": [
+     37,
+     55
+    ],
+    "/team": [
+     17,
+     28
+    ],
+    "/publications": [
+     12,
+     18
+    ],
+    "/news": [
+     10,
+     18
+    ],
+    "/opening": [
+     10,
+     11
+    ],
+    "/advisor": [
+     9,
+     16
+    ],
+    "/research": [
+     9,
+     15
+    ],
+    "Others": [
+     8,
+     12
+    ],
+    "/lectures": [
+     7,
+     12
+    ],
+    "/research/robotic-hands": [
+     6,
+     10
+    ],
+    "/research/hand-exoskeletons": [
+     2,
+     5
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     49,
+     186
+    ],
+    "google.com": [
+     5,
+     10
+    ],
+    "m.search.naver.com": [
+     2,
+     2
+    ],
+    "youtube.com": [
+     2,
+     2
+    ]
+   },
+   "countries": {
+    "KR": [
+     37,
+     182
+    ],
+    "Others": [
+     3,
+     3
+    ],
+    "CM": [
+     2,
+     3
+    ],
+    "JP": [
+     2,
+     4
+    ],
+    "AR": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "CH": [
+     1,
+     2
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-27": {
+   "visitors": 50,
+   "pageviews": 134,
+   "pages": {
+    "/": [
+     39,
+     49
+    ],
+    "/team": [
+     16,
+     21
+    ],
+    "/advisor": [
+     11,
+     16
+    ],
+    "/lectures": [
+     8,
+     10
+    ],
+    "/news": [
+     8,
+     9
+    ],
+    "/research/robotic-hands": [
+     8,
+     8
+    ],
+    "/research": [
+     7,
+     9
+    ],
+    "/publications": [
+     6,
+     8
+    ],
+    "/opening": [
+     5,
+     6
+    ],
+    "Others": [
+     5,
+     5
+    ],
+    "/research/factory-automation": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     49,
+     131
+    ],
+    "google.com": [
+     7,
+     7
+    ],
+    "m.search.naver.com": [
+     2,
+     2
+    ],
+    "youtube.com": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     38,
+     113
+    ],
+    "US": [
+     4,
+     18
+    ],
+    "CN": [
+     2,
+     3
+    ],
+    "AR": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "EG": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     2
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     1
+    ],
+    "Others": [
+     1,
+     1
+    ],
+    "PR": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-28": {
+   "visitors": 40,
+   "pageviews": 103,
+   "pages": {
+    "/": [
+     30,
+     39
+    ],
+    "/opening": [
+     8,
+     9
+    ],
+    "/team": [
+     8,
+     10
+    ],
+    "/lectures": [
+     6,
+     7
+    ],
+    "/advisor": [
+     5,
+     8
+    ],
+    "/news": [
+     5,
+     8
+    ],
+    "/research": [
+     5,
+     8
+    ],
+    "/research/robotic-hands": [
+     5,
+     5
+    ],
+    "/publications": [
+     4,
+     4
+    ],
+    "Others": [
+     3,
+     4
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     37,
+     95
+    ],
+    "youtube.com": [
+     3,
+     3
+    ],
+    "google.com": [
+     2,
+     3
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "search.naver.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     26,
+     88
+    ],
+    "BR": [
+     3,
+     3
+    ],
+    "PK": [
+     3,
+     3
+    ],
+    "US": [
+     2,
+     2
+    ],
+    "AR": [
+     1,
+     1
+    ],
+    "ET": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "JM": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     2
+    ],
+    "Others": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-29": {
+   "visitors": 47,
+   "pageviews": 139,
+   "pages": {
+    "/": [
+     40,
+     61
+    ],
+    "/lectures": [
+     15,
+     20
+    ],
+    "/team": [
+     15,
+     23
+    ],
+    "/advisor": [
+     8,
+     9
+    ],
+    "/news": [
+     7,
+     13
+    ],
+    "/publications": [
+     7,
+     7
+    ],
+    "/opening": [
+     5,
+     7
+    ],
+    "/research": [
+     3,
+     3
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     2
+    ],
+    "/research/optical-compact-force-sensor": [
+     1,
+     1
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     51,
+     140
+    ],
+    "cyber.sogang.ac.kr": [
+     3,
+     4
+    ],
+    "google.com": [
+     3,
+     3
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     34,
+     126
+    ],
+    "US": [
+     5,
+     8
+    ],
+    "CN": [
+     4,
+     4
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "CM": [
+     1,
+     2
+    ],
+    "DE": [
+     1,
+     1
+    ],
+    "ET": [
+     1,
+     2
+    ],
+    "IL": [
+     1,
+     1
+    ],
+    "NZ": [
+     1,
+     1
+    ],
+    "Others": [
+     1,
+     1
+    ],
+    "UA": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-11-30": {
+   "visitors": 55,
+   "pageviews": 168,
+   "pages": {
+    "/": [
+     42,
+     66
+    ],
+    "/lectures": [
+     17,
+     25
+    ],
+    "/team": [
+     14,
+     24
+    ],
+    "/news": [
+     11,
+     12
+    ],
+    "/research/robotic-hands": [
+     9,
+     10
+    ],
+    "/advisor": [
+     7,
+     10
+    ],
+    "/publications": [
+     6,
+     8
+    ],
+    "/research": [
+     5,
+     6
+    ],
+    "Others": [
+     5,
+     8
+    ],
+    "/research/hand-exoskeletons": [
+     3,
+     3
+    ],
+    "/research/factory-automation": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     50,
+     152
+    ],
+    "google.com": [
+     11,
+     13
+    ],
+    "cyber.sogang.ac.kr": [
+     3,
+     3
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "youtube.com": [
+     2,
+     2
+    ],
+    "bing.com": [
+     1,
+     1
+    ],
+    "scholar.google.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     39,
+     149
+    ],
+    "US": [
+     7,
+     10
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     2
+    ],
+    "BD": [
+     1,
+     4
+    ],
+    "BE": [
+     1,
+     1
+    ],
+    "CO": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "MX": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     2
+    ],
+    "TR": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-01": {
+   "visitors": 81,
+   "pageviews": 268,
+   "pages": {
+    "/": [
+     58,
+     81
+    ],
+    "/team": [
+     29,
+     58
+    ],
+    "/lectures": [
+     17,
+     24
+    ],
+    "/advisor": [
+     15,
+     20
+    ],
+    "/publications": [
+     14,
+     24
+    ],
+    "/news": [
+     10,
+     19
+    ],
+    "/research/robotic-hands": [
+     10,
+     12
+    ],
+    "/opening": [
+     9,
+     15
+    ],
+    "/research": [
+     8,
+     9
+    ],
+    "Others": [
+     6,
+     9
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     4,
+     5
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     78,
+     229
+    ],
+    "google.com": [
+     23,
+     28
+    ],
+    "youtube.com": [
+     7,
+     8
+    ],
+    "cyber.sogang.ac.kr": [
+     2,
+     3
+    ],
+    "l.facebook.com": [
+     2,
+     2
+    ],
+    "Others": [
+     1,
+     1
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "google.com.hk": [
+     1,
+     1
+    ],
+    "m.facebook.com": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     59,
+     220
+    ],
+    "US": [
+     9,
+     32
+    ],
+    "DE": [
+     4,
+     9
+    ],
+    "Others": [
+     4,
+     4
+    ],
+    "GB": [
+     2,
+     2
+    ],
+    "IN": [
+     2,
+     2
+    ],
+    "SG": [
+     2,
+     2
+    ],
+    "CA": [
+     1,
+     1
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "CO": [
+     1,
+     1
+    ],
+    "IT": [
+     1,
+     2
+    ]
+   }
+  },
+  "2026-12-02": {
+   "visitors": 59,
+   "pageviews": 161,
+   "pages": {
+    "/": [
+     41,
+     48
+    ],
+    "/team": [
+     20,
+     25
+    ],
+    "/advisor": [
+     16,
+     17
+    ],
+    "/publications": [
+     12,
+     20
+    ],
+    "/opening": [
+     11,
+     14
+    ],
+    "/lectures": [
+     10,
+     14
+    ],
+    "/news": [
+     9,
+     10
+    ],
+    "/research/robotic-hands": [
+     5,
+     5
+    ],
+    "/research": [
+     4,
+     4
+    ],
+    "Others": [
+     3,
+     3
+    ],
+    "/research/surgical-robots": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     50,
+     135
+    ],
+    "google.com": [
+     12,
+     15
+    ],
+    "facebook.com": [
+     4,
+     4
+    ],
+    "youtube.com": [
+     4,
+     4
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "m.facebook.com": [
+     1,
+     1
+    ],
+    "tramsackysu.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     46,
+     130
+    ],
+    "US": [
+     3,
+     7
+    ],
+    "DE": [
+     2,
+     8
+    ],
+    "GB": [
+     2,
+     2
+    ],
+    "BE": [
+     1,
+     3
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "IT": [
+     1,
+     2
+    ],
+    "Others": [
+     1,
+     6
+    ],
+    "PR": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-03": {
+   "visitors": 58,
+   "pageviews": 150,
+   "pages": {
+    "/": [
+     43,
+     58
+    ],
+    "/lectures": [
+     17,
+     18
+    ],
+    "/team": [
+     14,
+     16
+    ],
+    "/news": [
+     12,
+     16
+    ],
+    "/opening": [
+     10,
+     11
+    ],
+    "/publications": [
+     9,
+     9
+    ],
+    "/research/robotic-hands": [
+     5,
+     6
+    ],
+    "/advisor": [
+     4,
+     6
+    ],
+    "/research": [
+     4,
+     8
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     3
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     53,
+     131
+    ],
+    "google.com": [
+     10,
+     12
+    ],
+    "cyber.sogang.ac.kr": [
+     3,
+     3
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "bing.com": [
+     1,
+     1
+    ],
+    "facebook.com": [
+     1,
+     1
+    ],
+    "search.naver.com": [
+     1,
+     2
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     46,
+     129
+    ],
+    "US": [
+     3,
+     11
+    ],
+    "BR": [
+     2,
+     2
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "ET": [
+     2,
+     4
+    ],
+    "BD": [
+     1,
+     1
+    ],
+    "BO": [
+     1,
+     1
+    ],
+    "CO": [
+     1,
+     1
+    ],
+    "IQ": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-04": {
+   "visitors": 51,
+   "pageviews": 142,
+   "pages": {
+    "/": [
+     36,
+     53
+    ],
+    "/lectures": [
+     24,
+     35
+    ],
+    "/team": [
+     10,
+     19
+    ],
+    "/opening": [
+     7,
+     7
+    ],
+    "/publications": [
+     6,
+     7
+    ],
+    "/news": [
+     5,
+     5
+    ],
+    "Others": [
+     4,
+     5
+    ],
+    "/advisor": [
+     3,
+     4
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     2
+    ],
+    "/research/robotic-hands": [
+     2,
+     2
+    ],
+    "/updates": [
+     2,
+     3
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     48,
+     120
+    ],
+    "google.com": [
+     10,
+     14
+    ],
+    "eclass.sogang.ac.kr": [
+     3,
+     4
+    ],
+    "mail.google.com": [
+     2,
+     2
+    ],
+    "aocr.org": [
+     1,
+     1
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     42,
+     130
+    ],
+    "US": [
+     3,
+     4
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     3
+    ],
+    "PY": [
+     1,
+     1
+    ],
+    "SG": [
+     1,
+     1
+    ],
+    "SN": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-05": {
+   "visitors": 40,
+   "pageviews": 118,
+   "pages": {
+    "/": [
+     25,
+     34
+    ],
+    "/lectures": [
+     19,
+     27
+    ],
+    "/news": [
+     10,
+     11
+    ],
+    "/team": [
+     10,
+     14
+    ],
+    "/publications": [
+     5,
+     5
+    ],
+    "Others": [
+     5,
+     8
+    ],
+    "/advisor": [
+     3,
+     4
+    ],
+    "/opening": [
+     3,
+     3
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     3
+    ],
+    "/research/hand-exoskeletons": [
+     2,
+     7
+    ],
+    "/research/surgical-robots": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     35,
+     98
+    ],
+    "google.com": [
+     8,
+     10
+    ],
+    "cyber.sogang.ac.kr": [
+     5,
+     6
+    ],
+    "chatgpt.com": [
+     1,
+     1
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     30,
+     101
+    ],
+    "US": [
+     3,
+     4
+    ],
+    "AR": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "DE": [
+     1,
+     6
+    ],
+    "IR": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     1
+    ],
+    "PL": [
+     1,
+     2
+    ]
+   }
+  },
+  "2026-12-06": {
+   "visitors": 47,
+   "pageviews": 173,
+   "pages": {
+    "/": [
+     38,
+     63
+    ],
+    "/team": [
+     17,
+     26
+    ],
+    "/lectures": [
+     14,
+     16
+    ],
+    "/news": [
+     13,
+     17
+    ],
+    "/opening": [
+     13,
+     18
+    ],
+    "/advisor": [
+     11,
+     14
+    ],
+    "/publications": [
+     6,
+     11
+    ],
+    "/research": [
+     4,
+     5
+    ],
+    "/research/robotic-hands": [
+     4,
+     5
+    ],
+    "Others": [
+     2,
+     2
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     1,
+     1
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     47,
+     158
+    ],
+    "google.com": [
+     8,
+     8
+    ],
+    "cyber.sogang.ac.kr": [
+     3,
+     3
+    ],
+    "eclass.sogang.ac.kr": [
+     3,
+     3
+    ],
+    "chatgpt.com": [
+     2,
+     5
+    ],
+    "bing.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     37,
+     155
+    ],
+    "Others": [
+     3,
+     7
+    ],
+    "US": [
+     2,
+     4
+    ],
+    "BD": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "CO": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     3
+    ],
+    "HU": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     3
+    ],
+    "PL": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-07": {
+   "visitors": 39,
+   "pageviews": 120,
+   "pages": {
+    "/": [
+     31,
+     44
+    ],
+    "/team": [
+     13,
+     20
+    ],
+    "/lectures": [
+     11,
+     11
+    ],
+    "/opening": [
+     10,
+     14
+    ],
+    "/advisor": [
+     6,
+     9
+    ],
+    "/updates": [
+     6,
+     9
+    ],
+    "/news": [
+     5,
+     6
+    ],
+    "/publications": [
+     3,
+     4
+    ],
+    "Others": [
+     3,
+     12
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     2
+    ],
+    "/research/robotic-hands": [
+     2,
+     4
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     40,
+     117
+    ],
+    "google.com": [
+     4,
+     4
+    ],
+    "mail.google.com": [
+     4,
+     7
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     36,
+     120
+    ],
+    "US": [
+     3,
+     7
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "VE": [
+     1,
+     1
+    ],
+    "VN": [
+     1,
+     4
+    ],
+    "ZA": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-08": {
+   "visitors": 42,
+   "pageviews": 137,
+   "pages": {
+    "/": [
+     31,
+     53
+    ],
+    "/team": [
+     16,
+     22
+    ],
+    "/advisor": [
+     9,
+     11
+    ],
+    "/lectures": [
+     8,
+     9
+    ],
+    "/news": [
+     7,
+     10
+    ],
+    "/opening": [
+     7,
+     8
+    ],
+    "/updates": [
+     6,
+     9
+    ],
+    "/research/robotic-hands": [
+     5,
+     9
+    ],
+    "Others": [
+     5,
+     8
+    ],
+    "/publications": [
+     4,
+     5
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     6
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     41,
+     124
+    ],
+    "google.com": [
+     8,
+     12
+    ],
+    "mail.google.com": [
+     4,
+     7
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "search.naver.com": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     35,
+     122
+    ],
+    "US": [
+     4,
+     18
+    ],
+    "PL": [
+     2,
+     5
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     1
+    ],
+    "IQ": [
+     1,
+     2
+    ],
+    "MY": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-09": {
+   "visitors": 43,
+   "pageviews": 141,
+   "pages": {
+    "/": [
+     35,
+     46
+    ],
+    "/team": [
+     16,
+     22
+    ],
+    "/advisor": [
+     9,
+     13
+    ],
+    "/lectures": [
+     9,
+     13
+    ],
+    "/publications": [
+     8,
+     14
+    ],
+    "/news": [
+     7,
+     9
+    ],
+    "/opening": [
+     6,
+     7
+    ],
+    "/research": [
+     6,
+     6
+    ],
+    "/research/robotic-hands": [
+     4,
+     8
+    ],
+    "Others": [
+     2,
+     2
+    ],
+    "/research/hand-exoskeletons": [
+     1,
+     1
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     36,
+     129
+    ],
+    "google.com": [
+     9,
+     10
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     32,
+     125
+    ],
+    "US": [
+     4,
+     8
+    ],
+    "AU": [
+     2,
+     2
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     2
+    ]
+   }
+  },
+  "2026-12-10": {
+   "visitors": 35,
+   "pageviews": 138,
+   "pages": {
+    "/": [
+     24,
+     40
+    ],
+    "/team": [
+     15,
+     22
+    ],
+    "/opening": [
+     10,
+     13
+    ],
+    "/advisor": [
+     7,
+     10
+    ],
+    "/news": [
+     7,
+     9
+    ],
+    "Others": [
+     7,
+     18
+    ],
+    "/research": [
+     6,
+     6
+    ],
+    "/research/robotic-hands": [
+     6,
+     7
+    ],
+    "/publications": [
+     5,
+     6
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     3
+    ],
+    "/research/magnetic-gear": [
+     3,
+     5
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     34,
+     124
+    ],
+    "google.com": [
+     5,
+     6
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "cyber.sogang.ac.kr": [
+     2,
+     3
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "scholar.google.co.kr": [
+     1,
+     2
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     25,
+     124
+    ],
+    "BR": [
+     2,
+     2
+    ],
+    "HK": [
+     2,
+     2
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "DZ": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "NL": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     3
+    ],
+    "US": [
+     1,
+     3
+    ]
+   }
+  },
+  "2026-12-11": {
+   "visitors": 41,
+   "pageviews": 95,
+   "pages": {
+    "/": [
+     28,
+     35
+    ],
+    "/team": [
+     14,
+     21
+    ],
+    "/lectures": [
+     9,
+     10
+    ],
+    "/advisor": [
+     7,
+     10
+    ],
+    "/news": [
+     6,
+     6
+    ],
+    "/publications": [
+     3,
+     3
+    ],
+    "/research/robotic-hands": [
+     3,
+     3
+    ],
+    "/research": [
+     2,
+     3
+    ],
+    "/opening": [
+     1,
+     1
+    ],
+    "/research/factory-automation": [
+     1,
+     2
+    ],
+    "Others": [
+     1,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     38,
+     82
+    ],
+    "google.com": [
+     6,
+     8
+    ],
+    "cyber.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "library.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     35,
+     88
+    ],
+    "FR": [
+     3,
+     3
+    ],
+    "AR": [
+     1,
+     2
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "TH": [
+     1,
+     1
+    ],
+    "VN": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-12": {
+   "visitors": 38,
+   "pageviews": 146,
+   "pages": {
+    "/": [
+     32,
+     50
+    ],
+    "/team": [
+     11,
+     13
+    ],
+    "/advisor": [
+     10,
+     15
+    ],
+    "/news": [
+     10,
+     18
+    ],
+    "/lectures": [
+     9,
+     11
+    ],
+    "/opening": [
+     6,
+     8
+    ],
+    "Others": [
+     5,
+     18
+    ],
+    "/research/surgical-robots": [
+     4,
+     4
+    ],
+    "/publications": [
+     3,
+     5
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     2,
+     4
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     37,
+     141
+    ],
+    "google.com": [
+     3,
+     3
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ]
+   },
+   "countries": {
+    "KR": [
+     31,
+     133
+    ],
+    "FR": [
+     2,
+     2
+    ],
+    "PL": [
+     2,
+     2
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "DZ": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "PK": [
+     1,
+     6
+    ],
+    "US": [
+     1,
+     2
+    ]
+   }
+  },
+  "2026-12-13": {
+   "visitors": 33,
+   "pageviews": 120,
+   "pages": {
+    "/": [
+     29,
+     43
+    ],
+    "/team": [
+     15,
+     23
+    ],
+    "/lectures": [
+     11,
+     15
+    ],
+    "/advisor": [
+     7,
+     10
+    ],
+    "/opening": [
+     5,
+     10
+    ],
+    "/research": [
+     5,
+     6
+    ],
+    "Others": [
+     4,
+     8
+    ],
+    "/news": [
+     3,
+     5
+    ],
+    "/research/robotic-hands": [
+     3,
+     5
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     2,
+     2
+    ],
+    "/research/optical-compact-force-sensor": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     31,
+     112
+    ],
+    "google.com": [
+     5,
+     5
+    ],
+    "eclass.sogang.ac.kr": [
+     4,
+     7
+    ],
+    "cyber.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "mail.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     29,
+     121
+    ],
+    "HK": [
+     2,
+     2
+    ],
+    "CN": [
+     1,
+     1
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "IL": [
+     1,
+     1
+    ],
+    "NG": [
+     1,
+     2
+    ],
+    "PL": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-14": {
+   "visitors": 53,
+   "pageviews": 154,
+   "pages": {
+    "/": [
+     40,
+     50
+    ],
+    "/team": [
+     13,
+     18
+    ],
+    "/news": [
+     11,
+     12
+    ],
+    "/opening": [
+     11,
+     13
+    ],
+    "/advisor": [
+     10,
+     14
+    ],
+    "/lectures": [
+     10,
+     10
+    ],
+    "/research": [
+     9,
+     12
+    ],
+    "/publications": [
+     6,
+     8
+    ],
+    "/research/robotic-hands": [
+     6,
+     7
+    ],
+    "Others": [
+     5,
+     6
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     4,
+     4
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     51,
+     140
+    ],
+    "google.com": [
+     3,
+     3
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "m.search.naver.com": [
+     2,
+     2
+    ],
+    "bing.com": [
+     1,
+     1
+    ],
+    "cyber.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "scholar.google.com": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     40,
+     139
+    ],
+    "Others": [
+     3,
+     3
+    ],
+    "US": [
+     2,
+     4
+    ],
+    "ET": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     1
+    ],
+    "IL": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "IQ": [
+     1,
+     1
+    ],
+    "IT": [
+     1,
+     1
+    ],
+    "JO": [
+     1,
+     1
+    ],
+    "NL": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-15": {
+   "visitors": 48,
+   "pageviews": 131,
+   "pages": {
+    "/": [
+     32,
+     38
+    ],
+    "/team": [
+     16,
+     24
+    ],
+    "/lectures": [
+     12,
+     14
+    ],
+    "/news": [
+     8,
+     10
+    ],
+    "/publications": [
+     8,
+     12
+    ],
+    "/opening": [
+     7,
+     12
+    ],
+    "/advisor": [
+     6,
+     8
+    ],
+    "/research/robotic-hands": [
+     4,
+     5
+    ],
+    "/research": [
+     3,
+     7
+    ],
+    "Others": [
+     3,
+     3
+    ],
+    "/research/compact-variable-transmission": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     45,
+     119
+    ],
+    "google.com": [
+     5,
+     7
+    ],
+    "chatgpt.com": [
+     3,
+     4
+    ],
+    "cyber.sogang.ac.kr": [
+     2,
+     2
+    ],
+    "eclass.sogang.ac.kr": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     2
+    ]
+   },
+   "countries": {
+    "KR": [
+     33,
+     110
+    ],
+    "CN": [
+     4,
+     4
+    ],
+    "NL": [
+     2,
+     6
+    ],
+    "Others": [
+     2,
+     2
+    ],
+    "US": [
+     2,
+     2
+    ],
+    "FR": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     4
+    ],
+    "NP": [
+     1,
+     1
+    ],
+    "PL": [
+     1,
+     1
+    ],
+    "SE": [
+     1,
+     3
+    ],
+    "SG": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-16": {
+   "visitors": 56,
+   "pageviews": 149,
+   "pages": {
+    "/": [
+     40,
+     52
+    ],
+    "/opening": [
+     22,
+     26
+    ],
+    "/team": [
+     13,
+     17
+    ],
+    "/advisor": [
+     8,
+     8
+    ],
+    "/news": [
+     8,
+     11
+    ],
+    "/publications": [
+     8,
+     10
+    ],
+    "/lectures": [
+     4,
+     5
+    ],
+    "/research/robotic-hands": [
+     4,
+     4
+    ],
+    "Others": [
+     4,
+     9
+    ],
+    "/research": [
+     3,
+     5
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     3
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     54,
+     134
+    ],
+    "google.com": [
+     10,
+     12
+    ],
+    "chatgpt.com": [
+     2,
+     2
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     39,
+     113
+    ],
+    "GB": [
+     3,
+     3
+    ],
+    "Others": [
+     3,
+     5
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "FR": [
+     2,
+     2
+    ],
+    "NL": [
+     2,
+     13
+    ],
+    "US": [
+     2,
+     7
+    ],
+    "BN": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "IR": [
+     1,
+     1
+    ],
+    "PE": [
+     1,
+     2
+    ]
+   }
+  },
+  "2026-12-17": {
+   "visitors": 32,
+   "pageviews": 130,
+   "pages": {
+    "/": [
+     25,
+     37
+    ],
+    "/team": [
+     14,
+     19
+    ],
+    "/opening": [
+     12,
+     15
+    ],
+    "/news": [
+     9,
+     12
+    ],
+    "/publications": [
+     9,
+     15
+    ],
+    "/advisor": [
+     7,
+     8
+    ],
+    "/lectures": [
+     6,
+     6
+    ],
+    "/research": [
+     6,
+     7
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     3
+    ],
+    "/research/robotic-hands": [
+     3,
+     4
+    ],
+    "Others": [
+     3,
+     4
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     30,
+     120
+    ],
+    "google.com": [
+     8,
+     8
+    ],
+    "m.search.naver.com": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     25,
+     122
+    ],
+    "GB": [
+     2,
+     2
+    ],
+    "US": [
+     2,
+     2
+    ],
+    "CA": [
+     1,
+     2
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "SG": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-18": {
+   "visitors": 29,
+   "pageviews": 100,
+   "pages": {
+    "/": [
+     20,
+     28
+    ],
+    "/team": [
+     12,
+     15
+    ],
+    "Others": [
+     9,
+     17
+    ],
+    "/opening": [
+     6,
+     7
+    ],
+    "/research/robotic-hands": [
+     6,
+     8
+    ],
+    "/publications": [
+     5,
+     6
+    ],
+    "/news": [
+     4,
+     7
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     3,
+     4
+    ],
+    "/research/compact-variable-transmission": [
+     3,
+     3
+    ],
+    "/research/magnetic-gear": [
+     3,
+     3
+    ],
+    "/research/hand-exoskeletons": [
+     2,
+     2
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     27,
+     94
+    ],
+    "google.com": [
+     3,
+     3
+    ],
+    "chatgpt.com": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     24,
+     94
+    ],
+    "US": [
+     3,
+     3
+    ],
+    "JP": [
+     2,
+     3
+    ]
+   }
+  },
+  "2026-12-19": {
+   "visitors": 38,
+   "pageviews": 104,
+   "pages": {
+    "/": [
+     26,
+     41
+    ],
+    "/team": [
+     14,
+     19
+    ],
+    "/opening": [
+     9,
+     11
+    ],
+    "/news": [
+     7,
+     7
+    ],
+    "/advisor": [
+     6,
+     6
+    ],
+    "/publications": [
+     6,
+     13
+    ],
+    "/lectures": [
+     5,
+     6
+    ],
+    "/research/robotic-hands": [
+     3,
+     3
+    ],
+    "/research": [
+     2,
+     2
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     1,
+     1
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     33,
+     98
+    ],
+    "google.com": [
+     10,
+     10
+    ],
+    "cn.bing.com": [
+     1,
+     1
+    ]
+   },
+   "countries": {
+    "KR": [
+     31,
+     100
+    ],
+    "DE": [
+     2,
+     2
+    ],
+    "HK": [
+     2,
+     2
+    ],
+    "BD": [
+     1,
+     1
+    ],
+    "CA": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "TW": [
+     1,
+     1
+    ],
+    "US": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-20": {
+   "visitors": 26,
+   "pageviews": 132,
+   "pages": {
+    "/": [
+     22,
+     39
+    ],
+    "/team": [
+     15,
+     26
+    ],
+    "/opening": [
+     10,
+     18
+    ],
+    "/news": [
+     7,
+     10
+    ],
+    "/publications": [
+     7,
+     13
+    ],
+    "/research": [
+     5,
+     6
+    ],
+    "/advisor": [
+     4,
+     9
+    ],
+    "/research/robotic-hands": [
+     4,
+     6
+    ],
+    "/lectures": [
+     3,
+     5
+    ],
+    "/research/ai-based-multifinger-grasping": [
+     3,
+     5
+    ],
+    "Others": [
+     3,
+     9
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     27,
+     134
+    ],
+    "google.com": [
+     4,
+     6
+    ],
+    "m.search.naver.com": [
+     2,
+     2
+    ],
+    "chatgpt.com": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     1
+    ],
+    "youtube.com": [
+     1,
+     2
+    ]
+   },
+   "countries": {
+    "KR": [
+     22,
+     122
+    ],
+    "TH": [
+     2,
+     16
+    ],
+    "US": [
+     2,
+     2
+    ],
+    "DE": [
+     1,
+     1
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     3
+    ],
+    "PK": [
+     1,
+     1
+    ]
+   }
+  },
+  "2026-12-21": {
+   "visitors": 47,
+   "pageviews": 128,
+   "pages": {
+    "/": [
+     32,
+     44
+    ],
+    "/team": [
+     21,
+     28
+    ],
+    "/opening": [
+     10,
+     12
+    ],
+    "/news": [
+     8,
+     11
+    ],
+    "/advisor": [
+     7,
+     7
+    ],
+    "/publications": [
+     5,
+     8
+    ],
+    "/research": [
+     5,
+     5
+    ],
+    "/research/robotic-hands": [
+     5,
+     7
+    ],
+    "/lectures": [
+     3,
+     3
+    ],
+    "/research/factory-automation": [
+     2,
+     2
+    ],
+    "Others": [
+     2,
+     3
+    ]
+   },
+   "referrers": {
+    "(direct)": [
+     42,
+     113
+    ],
+    "google.com": [
+     10,
+     11
+    ],
+    "google.com.hk": [
+     1,
+     1
+    ],
+    "m.search.naver.com": [
+     1,
+     2
+    ],
+    "search.naver.com": [
+     1,
+     1
+    ],
+    "teams.public.onecdn.static.microsoft": [
+     1,
+     2
+    ]
+   },
+   "countries": {
+    "KR": [
+     38,
+     114
+    ],
+    "CN": [
+     3,
+     6
+    ],
+    "GB": [
+     2,
+     2
+    ],
+    "US": [
+     2,
+     4
+    ],
+    "(direct)": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     1
+    ],
+    "JP": [
+     1,
+     1
+    ],
+    "VE": [
+     1,
+     1
+    ]
+   }
   }
  },
  "note": "Daily visitor counts preserved from Vercel Web Analytics (UTC calendar days = KST 09:00 to next 09:00). Days with page views also keep top pages / referrers / countries as {label: [visitors, pageviews]}.",
- "updated": "2026-11-05 22:45 KST"
+ "updated": "2026-12-22 16:28 KST"
 }
