@@ -30,15 +30,14 @@ export const labGallery: { src: string; caption: string }[] = [
   { src: '/images/lab/lab-space-1.webp', caption: 'Workspace 1 (RA313) — main research space' },
   { src: '/images/lab/lab-equipment.webp', caption: 'Workspace 1 (RA313) — robot experiment area' },
   { src: '/images/lab/lab-space-2.webp', caption: 'Workspace 1 (RA313) — renovated interior' },
-  { src: '/images/lab/workspace-cy507.webp', caption: 'Workspace 2 (CY507)' },
-  { src: '/images/lab/workspace-te608a.webp', caption: 'Workspace 3 (TE608A) — moved in July 2026' },
-  { src: '/images/lab/workspace-te608a-2.webp', caption: 'Workspace 3 (TE608A) — student work area' },
-  { src: '/images/lab/r614-sign.webp', caption: 'Workspace 4 (R614) — new lab space opened in December 2026' },
-  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 4 (R614) — office and meeting area' },
-  { src: '/images/lab/r614-workbench.webp', caption: 'Workspace 4 (R614) — electronics workbench and desks' },
-  { src: '/images/lab/r614-mocap.webp', caption: 'Workspace 4 (R614) — motion-capture (OptiTrack) experiment area' },
-  { src: '/images/lab/r614-3dprint.webp', caption: 'Workspace 4 (R614) — 3D printing room' },
-  { src: '/images/lab/r614-floor.webp', caption: 'Workspace 4 (R614) — open experiment floor' },
+  { src: '/images/lab/workspace-te608a.webp', caption: 'Workspace 2 (TE608A) — moved in July 2026' },
+  { src: '/images/lab/workspace-te608a-2.webp', caption: 'Workspace 2 (TE608A) — student work area' },
+  { src: '/images/lab/r614-sign.webp', caption: 'Workspace 3 (R614) — new lab space opened in December 2026' },
+  { src: '/images/lab/workspace-r614.webp', caption: 'Workspace 3 (R614) — office and meeting area' },
+  { src: '/images/lab/r614-workbench.webp', caption: 'Workspace 3 (R614) — electronics workbench and desks' },
+  { src: '/images/lab/r614-mocap.webp', caption: 'Workspace 3 (R614) — motion-capture (OptiTrack) experiment area' },
+  { src: '/images/lab/r614-3dprint.webp', caption: 'Workspace 3 (R614) — 3D printing room' },
+  { src: '/images/lab/r614-floor.webp', caption: 'Workspace 3 (R614) — open experiment floor' },
 ];
 
 
