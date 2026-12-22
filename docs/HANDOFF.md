@@ -17,6 +17,7 @@ _최종 갱신: 2026-09-23 (T-ASE 게재 반영 · MEE1006 강의 개설 세션)
   2026.07 뉴스 'Workspace 3 moved to TE608A'는 당시 기록이라 그대로 둠.
   **FR5 실물 사진(같은 날, 교수가 새로 온 로봇팔 사진 전달)**: Equipment의 FAIRINO FR5를 제조사 이미지에서 연구실 실물 사진
   (`equipment-fairino-fr5-lab.webp`, 세로 사진을 4:3으로 크롭)으로 교체, '(image: FAIRINO)' 표기 삭제, 제조사 이미지 파일 삭제.
+  교수 지시로 문구에 '(2 units)' 추가 — 2대째 입고(2026-12).
 
 - 새 로봇팔 2종 + R614 새 공간 (2026-12-20, 교수 지시): ①Team > Equipment 맨 앞에 'Dual-arm manipulation platform — two AgileX
   NERO arms…'(김도영 12/15 메일 실물 사진을 검은 4:3 캔버스에 배치, `equipment-agilex-dual-arm.webp`)와 'FAIRINO FR5 — collaborative
