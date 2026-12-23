@@ -14,6 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
+  { date: '2026.12.23', kind: 'Publication', title: 'TBME review paper on robots for hospital sterile processing is now on IEEE Xplore (Early Access)', href: '/news#2026-12-review-paper-on-robots-for-hospital-sterile-processing-accepted-to-ieee-' },
   { date: '2026.12.22', kind: 'News', title: 'New lab space opens in R614', href: '/news#2026-12-new-lab-space-opens-in-r614' },
   { date: '2026.12.20', kind: 'News', title: 'New robot arms on the Team page: AgileX NERO dual-arm platform and FAIRINO FR5', href: '/team' },
   { date: '2026.12.16', kind: 'News', title: 'Fall 2027 openings: 2 positions for the Ph.D. and integrated M.S./Ph.D. programs', href: '/opening#graduate' },

@@ -385,3 +385,20 @@ PREPRINT로 분리한 것과 맞춤. 학회 투고 후 arXiv에 먼저 올린 �
 7. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: Preprints 소제목 아래 4개 항목의 최종 텍스트, Journal Articles에서 빠진 항목 확인,
    머리글 날짜, PDF 쪽수(7쪽에서 늘었는지), 저장 시각.
 8. .bridge-done 에 task-016 기록.
+
+## task-017 (2026-12-23) — CV의 TBME 논문 줄을 Early Access 표기로 변경 + 머리글 날짜 + PDF 재출력 (PC 로컬 파일)
+(교수가 2026-12-23 IEEE 메일 캡처 전달 — "Some Robots Downstairs…"가 IEEE Xplore Early Access로 공개됨,
+document/11856776, DOI 10.1109/TBME.2026.3766311. 홈페이지 Publications·News는 반영 완료.)
+
+대상 파일: task-016과 같은 CV Word 파일과 같은 폴더의 같은 이름 PDF.
+
+할 일 (서식 그대로, 텍스트만 교체 — 이미 바뀌어 있으면 건너뛰고 보고):
+"Lists of Scientific Publications" > "Journal Articles" 첫 항목
+1. "… in IEEE Transactions on Biomedical Engineering, 2026 (Accepted)"
+   →  "… in IEEE Transactions on Biomedical Engineering, Early Access, Dec. 2026, doi: 10.1109/TBME.2026.3766311."
+   (바로 아래 T-ASE 항목의 "Early Access, Sep. 2026, doi: …" 표기와 같은 형식. 저자·제목은 그대로)
+공통
+2. 페이지 머리글 날짜 "December 20, 2026" → "December 23, 2026"
+3. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
+4. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 바뀐 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수, 저장 시각.
+5. .bridge-done 에 task-017 기록.
