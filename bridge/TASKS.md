@@ -402,3 +402,24 @@ document/11856776, DOI 10.1109/TBME.2026.3766311. 홈페이지 Publications·New
 3. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
 4. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 바뀐 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수, 저장 시각.
 5. .bridge-done 에 task-017 기록.
+
+## task-018 (2026-12-23) — CV: TBME 논문 Early Access 표기 + 하네스 특허 정규출원 반영 + 머리글 날짜 + PDF 재출력 (task-017 포함, 이것 하나만 수행하면 됨)
+(교수 지시 2026-12-23 "업데이트 및 CV 반영할 것 찾기". 공개 CV PDF가 아직 12/20본이라 task-017이 미수행 — 이 task가 대체한다.)
+
+대상 파일: task-016과 같은 CV Word 파일과 같은 폴더의 같은 이름 PDF.
+
+할 일 (서식 그대로, 텍스트만 교체 — 이미 바뀌어 있으면 건너뛰고 보고):
+"Lists of Scientific Publications" > "Journal Articles" 첫 항목 (task-017과 동일)
+1. "… in IEEE Transactions on Biomedical Engineering, 2026 (Accepted)"
+   →  "… in IEEE Transactions on Biomedical Engineering, Early Access, Dec. 2026, doi: 10.1109/TBME.2026.3766311."
+   (바로 아래 T-ASE 항목의 "Early Access, Sep. 2026, doi: …" 표기와 같은 형식. 저자·제목은 그대로)
+"Domestic Patent" 절 첫 항목 (정석환, 서준호, 최은규)
+2. "“2열 플렉시블 리본형 하네스 케이블의 자동 조립 시스템”, South Korea Patent, 10-2026-0195251 (2026.10.12), patent pending"
+   →  "“2열 하네스 케이블 자동 조립장치”, South Korea Patent, 10-2026-0271318 (2026.12.23), patent pending"
+   (근거: 2026-12-23 산학협력단·특허법인 PCR 출원 완료 통지 — 10/12 가출원을 국내우선권주장한 정규출원. 발명자 순서 그대로.
+    같은 절의 준직구동 핸드 건이 정규출원 번호 10-2026-0075758만 적은 것과 같은 방식)
+공통
+3. 페이지 머리글 날짜 "December 20, 2026" → "December 23, 2026"
+4. 저장(같은 파일명·위치 덮어쓰기) → Word로 같은 폴더에 PDF 내보내기(기존 PDF 덮어쓰기, Drive id 유지)
+5. 'RIM Lab 홈페이지 관리' (cloud)에 SendMessage로 보고: 바뀐 두 줄의 최종 텍스트, 머리글 날짜, PDF 쪽수, 저장 시각.
+6. .bridge-done 에 task-017, task-018 기록.

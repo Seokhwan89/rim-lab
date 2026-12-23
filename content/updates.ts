@@ -14,6 +14,7 @@ export type UpdateItem = {
 };
 
 export const updates: UpdateItem[] = [
+  { date: '2026.12.23', kind: 'Patent', title: 'Patent application filed: automated assembly apparatus for two-row harness cables (KR 10-2026-0271318, regular filing)', href: '/publications' },
   { date: '2026.12.23', kind: 'Publication', title: 'TBME review paper on robots for hospital sterile processing is now on IEEE Xplore (Early Access)', href: '/news#2026-12-review-paper-on-robots-for-hospital-sterile-processing-accepted-to-ieee-' },
   { date: '2026.12.22', kind: 'News', title: 'New lab space opens in R614', href: '/news#2026-12-new-lab-space-opens-in-r614' },
   { date: '2026.12.20', kind: 'News', title: 'New robot arms on the Team page: AgileX NERO dual-arm platform and FAIRINO FR5', href: '/team' },
